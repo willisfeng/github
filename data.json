@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T01:14:51.949Z",
+  "updated_at": "2026-11-28T23:27:40.100Z",
   "query_date_range": "2026-11-21 ~ 2026-11-28",
-  "total_found": 2283926,
+  "total_found": 2582376,
   "count": 9,
   "repos": [
     {
@@ -15,40 +15,17 @@
       "html_url": "https://github.com/Marvisak/VIctory",
       "description": "An attempt at running GTA VI on PC",
       "language": "Rust",
-      "stargazers_count": 13816,
-      "forks_count": 2375,
-      "open_issues_count": 2315,
+      "stargazers_count": 14160,
+      "forks_count": 2514,
+      "open_issues_count": 2390,
       "topics": [],
       "created_at": "2026-11-23T21:47:25Z",
-      "updated_at": "2026-11-28T01:11:28Z",
+      "updated_at": "2026-11-28T23:26:59Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
       },
       "readme_snippet": "VIctory\nRuns Grand Theft Auto VI (Xbox Series X|S) natively on Windows, from files\nthe user supplies.\nThe title's x86-64 code runs unchanged inside our process; VIctory supplies\nthe platform underneath it and converts the title's data, ahead of time where\nit can (shaders and pipelines too, see Getti"
-    },
-    {
-      "id": 1470579726,
-      "full_name": "fxceless/victory-fork",
-      "name": "victory-fork",
-      "owner": {
-        "login": "fxceless",
-        "avatar_url": "https://avatars.githubusercontent.com/u/36782933?v=4"
-      },
-      "html_url": "https://github.com/fxceless/victory-fork",
-      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "language": "Rust",
-      "stargazers_count": 3358,
-      "forks_count": 1015,
-      "open_issues_count": 1240,
-      "topics": [],
-      "created_at": "2026-11-24T18:02:37Z",
-      "updated_at": "2026-11-28T00:50:52Z",
-      "license": {
-        "spdx_id": "GPL-3.0",
-        "key": "gpl-3.0"
-      },
-      "readme_snippet": "VIctory fork\n**As of 27 November 2026 this repository is based on\nVIctory-NVIDIA by\ntrustno1-coder.** Its tree at commit\n959dcaf replaces this fork's own line of work.\nWhy. On the PC this fork was developed on (GeForce RTX 4070, 32 GB of\nRAM), VIctory-NVIDIA runs the title clearly better. In a 25-mi"
     },
     {
       "id": 1472451283,
@@ -61,9 +38,9 @@
       "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
       "language": "Rust",
-      "stargazers_count": 3342,
-      "forks_count": 1180,
-      "open_issues_count": 352,
+      "stargazers_count": 6834,
+      "forks_count": 2231,
+      "open_issues_count": 982,
       "topics": [
         "compatibility-layer",
         "directx-12",
@@ -73,12 +50,35 @@
         "rust"
       ],
       "created_at": "2026-11-25T23:35:29Z",
-      "updated_at": "2026-11-28T01:14:03Z",
+      "updated_at": "2026-11-28T23:27:16Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
       },
       "readme_snippet": "VIctory on NVIDIA\n> Reporting a problem? Please attach both logs from the run that went\n> wrong. Without them we can only guess. Paste %LOCALAPPDATA% into the address\n> bar of File Explorer to get there.\n>\n> 1. The play log, in %LOCALAPPDATA%\\victory\\logs\\: the newest\n>    victory-nvidia-play---.log"
+    },
+    {
+      "id": 1470579726,
+      "full_name": "fxceless/victory-fork",
+      "name": "victory-fork",
+      "owner": {
+        "login": "fxceless",
+        "avatar_url": "https://avatars.githubusercontent.com/u/36782933?v=4"
+      },
+      "html_url": "https://github.com/fxceless/victory-fork",
+      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "language": "Rust",
+      "stargazers_count": 3381,
+      "forks_count": 1011,
+      "open_issues_count": 1236,
+      "topics": [],
+      "created_at": "2026-11-24T18:02:37Z",
+      "updated_at": "2026-11-28T23:04:34Z",
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "key": "gpl-3.0"
+      },
+      "readme_snippet": "VIctory fork\n**As of 27 November 2026 this repository is based on\nVIctory-NVIDIA by\ntrustno1-coder.** Its tree at commit\n959dcaf replaces this fork's own line of work.\nWhy. On the PC this fork was developed on (GeForce RTX 4070, 32 GB of\nRAM), VIctory-NVIDIA runs the title clearly better. In a 25-mi"
     },
     {
       "id": 1469441675,
@@ -91,12 +91,12 @@
       "html_url": "https://github.com/ProjectLeonida/mandy",
       "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
       "language": "Python",
-      "stargazers_count": 2863,
-      "forks_count": 622,
-      "open_issues_count": 1501,
+      "stargazers_count": 3255,
+      "forks_count": 700,
+      "open_issues_count": 956,
       "topics": [],
       "created_at": "2026-11-23T23:54:39Z",
-      "updated_at": "2026-11-28T01:13:34Z",
+      "updated_at": "2026-11-28T23:25:59Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
@@ -114,9 +114,9 @@
       "html_url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
       "language": "TypeScript",
-      "stargazers_count": 2262,
-      "forks_count": 367,
-      "open_issues_count": 73,
+      "stargazers_count": 2949,
+      "forks_count": 451,
+      "open_issues_count": 78,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -140,7 +140,7 @@
         "wechat-minigame"
       ],
       "created_at": "2026-11-25T10:35:45Z",
-      "updated_at": "2026-11-28T01:12:03Z",
+      "updated_at": "2026-11-28T23:26:39Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
@@ -158,9 +158,9 @@
       "html_url": "https://github.com/alesha-pro/llm.asm",
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "language": "Assembly",
-      "stargazers_count": 2225,
-      "forks_count": 338,
-      "open_issues_count": 22,
+      "stargazers_count": 2924,
+      "forks_count": 450,
+      "open_issues_count": 31,
       "topics": [
         "assembly",
         "avx2",
@@ -174,12 +174,35 @@
         "x86-64"
       ],
       "created_at": "2026-11-25T07:28:51Z",
-      "updated_at": "2026-11-28T01:09:03Z",
+      "updated_at": "2026-11-28T23:24:32Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "llm.asm\nThree complete LLM projects written in 100% pure x86-64 NASM assembly.\nZero C, zero C++, zero Rust, zero libc, zero libm, zero runtime dependencies.\nAssembled directly with nasm and linked with ld. Every math kernel (expf, sincosf, RMSNorm, RoPE, SiLU, Softmax), AVX2+FMA+F16C GEMM/GEMV engin"
+    },
+    {
+      "id": 1472124387,
+      "full_name": "Reukix/Reloc",
+      "name": "Reloc",
+      "owner": {
+        "login": "Reukix",
+        "avatar_url": "https://avatars.githubusercontent.com/u/120629904?v=4"
+      },
+      "html_url": "https://github.com/Reukix/Reloc",
+      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "language": "Swift",
+      "stargazers_count": 2596,
+      "forks_count": 554,
+      "open_issues_count": 1,
+      "topics": [],
+      "created_at": "2026-11-25T17:29:48Z",
+      "updated_at": "2026-11-28T23:27:14Z",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "key": "agpl-3.0"
+      },
+      "readme_snippet": "Reloc\n  面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具\n  \n    基于 Swift 与 Objective-C 构建 · 支持简体中文、繁體中文、英文、日文与韩文 · 通过本机虚拟外设实现外设级定位注入\n  \n  \n    \n    \n    \n  \n---\n简介\nReloc 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用。应用直接通过系统 CoreAccessories 在本机创建虚拟外设连接与 iAP2 端点，完成 iAP2 链路同步、MFi-v3 鉴权及 NMEA-0183（$GPGGA / $GPRMC）报文流式下发，使系统以标准外设 GP"
     },
     {
       "id": 1467519193,
@@ -192,9 +215,9 @@
       "html_url": "https://github.com/os6/nospeaker",
       "description": "make your macbook's trackpad talk using its haptic motor",
       "language": "Swift",
-      "stargazers_count": 1991,
-      "forks_count": 107,
-      "open_issues_count": 23,
+      "stargazers_count": 2018,
+      "forks_count": 111,
+      "open_issues_count": 24,
       "topics": [
         "haptics",
         "macos",
@@ -202,7 +225,7 @@
         "trackpad"
       ],
       "created_at": "2026-11-22T12:05:54Z",
-      "updated_at": "2026-11-28T01:07:34Z",
+      "updated_at": "2026-11-28T22:34:06Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -220,47 +243,14 @@
       "html_url": "https://github.com/crhywun/g1-acq",
       "description": null,
       "language": "JavaScript",
-      "stargazers_count": 1794,
-      "forks_count": 409,
+      "stargazers_count": 1861,
+      "forks_count": 428,
       "open_issues_count": 9,
       "topics": [],
       "created_at": "2026-11-22T10:53:17Z",
-      "updated_at": "2026-11-28T01:03:23Z",
+      "updated_at": "2026-11-28T22:02:10Z",
       "license": null,
       "readme_snippet": "g1-acq\n> 💬 AI羊毛交流群:https://t.me/muihbb —— 交流 AI 优惠、订阅羊毛\nGoogle One（iOS）订阅入口的商品 ID 改写与采集工具，适用于 Shadowrocket / 小火箭。\nv7.13.0 主模块为 G1 ACQ SKU 管理，共五套预制模板；「1 元 Pro · 月付源核对」改用两条月付 exact：旧 Pro 月付 g1.ios.2tb.ai.m 与已采集的 AI 月付候选 g1.ios.ai.2tb.m.ip_3mo_75p.acq，目标均为裸 ID com.google.gemini.2tb.ai.m.3month_ip_99p。"
-    },
-    {
-      "id": 1467880545,
-      "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "name": "Stream-Tube-Desktop",
-      "owner": {
-        "login": "Avaneesh-Inamdar",
-        "avatar_url": "https://avatars.githubusercontent.com/u/104128879?v=4"
-      },
-      "html_url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
-      "language": "Rust",
-      "stargazers_count": 1657,
-      "forks_count": 144,
-      "open_issues_count": 35,
-      "topics": [
-        "dearrow",
-        "desktop-app",
-        "gpui",
-        "mpv",
-        "rust",
-        "sponsorblock",
-        "windows",
-        "youtube",
-        "youtube-client"
-      ],
-      "created_at": "2026-11-22T18:50:17Z",
-      "updated_at": "2026-11-28T01:05:03Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "Stream Tube\n  A native YouTube client for Windows and Linux, written in Rust.\n  No browser, no ads, no tracking. SponsorBlock, DeArrow and Return YouTube Dislike built in.\n  \n  \n  \n  \n  \n  \nWhy\nI wanted YouTube on my desktop without keeping a browser tab open, and without the\nads, autoplaying junk a"
     }
   ]
 }
