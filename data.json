@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T23:27:40.100Z",
-  "query_date_range": "2026-11-21 ~ 2026-11-28",
-  "total_found": 2582376,
+  "updated_at": "2026-11-29T23:47:48.546Z",
+  "query_date_range": "2026-11-22 ~ 2026-11-29",
+  "total_found": 2598780,
   "count": 9,
   "repos": [
     {
@@ -15,12 +15,12 @@
       "html_url": "https://github.com/Marvisak/VIctory",
       "description": "An attempt at running GTA VI on PC",
       "language": "Rust",
-      "stargazers_count": 14160,
-      "forks_count": 2514,
-      "open_issues_count": 2390,
+      "stargazers_count": 14383,
+      "forks_count": 2631,
+      "open_issues_count": 2445,
       "topics": [],
       "created_at": "2026-11-23T21:47:25Z",
-      "updated_at": "2026-11-28T23:26:59Z",
+      "updated_at": "2026-11-29T23:47:21Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
@@ -38,9 +38,9 @@
       "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
       "language": "Rust",
-      "stargazers_count": 6834,
-      "forks_count": 2231,
-      "open_issues_count": 982,
+      "stargazers_count": 9338,
+      "forks_count": 2892,
+      "open_issues_count": 1673,
       "topics": [
         "compatibility-layer",
         "directx-12",
@@ -50,35 +50,46 @@
         "rust"
       ],
       "created_at": "2026-11-25T23:35:29Z",
-      "updated_at": "2026-11-28T23:27:16Z",
+      "updated_at": "2026-11-29T23:47:06Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
       },
-      "readme_snippet": "VIctory on NVIDIA\n> Reporting a problem? Please attach both logs from the run that went\n> wrong. Without them we can only guess. Paste %LOCALAPPDATA% into the address\n> bar of File Explorer to get there.\n>\n> 1. The play log, in %LOCALAPPDATA%\\victory\\logs\\: the newest\n>    victory-nvidia-play---.log"
+      "readme_snippet": "VIctory on NVIDIA\n> Reporting a problem? Please attach both logs from the run that went\n> wrong. Without them we can only guess. Paste %LOCALAPPDATA% into the address\n> bar of File Explorer for the default paths below. With VICTORY_HOME set,\n> look for logs there. victory.exe config shows the active"
     },
     {
-      "id": 1470579726,
-      "full_name": "fxceless/victory-fork",
-      "name": "victory-fork",
+      "id": 1471422729,
+      "full_name": "alesha-pro/llm.asm",
+      "name": "llm.asm",
       "owner": {
-        "login": "fxceless",
-        "avatar_url": "https://avatars.githubusercontent.com/u/36782933?v=4"
+        "login": "alesha-pro",
+        "avatar_url": "https://avatars.githubusercontent.com/u/68546545?v=4"
       },
-      "html_url": "https://github.com/fxceless/victory-fork",
-      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "language": "Rust",
-      "stargazers_count": 3381,
-      "forks_count": 1011,
-      "open_issues_count": 1236,
-      "topics": [],
-      "created_at": "2026-11-24T18:02:37Z",
-      "updated_at": "2026-11-28T23:04:34Z",
+      "html_url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "language": "Python",
+      "stargazers_count": 3685,
+      "forks_count": 568,
+      "open_issues_count": 30,
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "osdev",
+        "qwen",
+        "transformer",
+        "x86-64"
+      ],
+      "created_at": "2026-11-25T07:28:51Z",
+      "updated_at": "2026-11-29T23:47:24Z",
       "license": {
-        "spdx_id": "GPL-3.0",
-        "key": "gpl-3.0"
+        "spdx_id": "MIT",
+        "key": "mit"
       },
-      "readme_snippet": "VIctory fork\n**As of 27 November 2026 this repository is based on\nVIctory-NVIDIA by\ntrustno1-coder.** Its tree at commit\n959dcaf replaces this fork's own line of work.\nWhy. On the PC this fork was developed on (GeForce RTX 4070, 32 GB of\nRAM), VIctory-NVIDIA runs the title clearly better. In a 25-mi"
+      "readme_snippet": "llm.asm\nAI where it doesn't belong: bare metal, Ring -1 hypervisors, and Linux kernel eBPF.  \n*Zero libc. Zero runtime dependencies. Tens of kilobytes.*\nProjects · Benchmarks · Proof · Quick Start · Ecosystem · Contributing · MIT License\n---\nProjects\n| Phase | Target | Size | Stack | Headline Result"
     },
     {
       "id": 1469441675,
@@ -91,17 +102,17 @@
       "html_url": "https://github.com/ProjectLeonida/mandy",
       "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
       "language": "Python",
-      "stargazers_count": 3255,
-      "forks_count": 700,
-      "open_issues_count": 956,
+      "stargazers_count": 3533,
+      "forks_count": 752,
+      "open_issues_count": 757,
       "topics": [],
       "created_at": "2026-11-23T23:54:39Z",
-      "updated_at": "2026-11-28T23:25:59Z",
+      "updated_at": "2026-11-29T23:28:16Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
       },
-      "readme_snippet": "Leonida Continued\n  \nGrand Theft Auto VI (Xbox Series) running natively on Windows, built on your PC from your own copy.\n  Other languages |\n  Status |\n  How to build |\n  How it works |\n  Want to help? |\n  Credits |\n  License |\n  Discord |\n  Telegram\nLeonida is a static recompilation project. The Xb"
+      "readme_snippet": "Leonida Continued\n  \nGrand Theft Auto VI (Xbox Series) running on Windows, from your own copy.\n  Other languages |\n  Status |\n  Playing it |\n  Known problems |\n  The rest of the repository |\n  Want to help? |\n  Credits |\n  License |\n  Discord |\n  Telegram\nLeonida runs the Xbox Series version of Gran"
     },
     {
       "id": 1471624301,
@@ -114,9 +125,9 @@
       "html_url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
       "language": "TypeScript",
-      "stargazers_count": 2949,
-      "forks_count": 451,
-      "open_issues_count": 78,
+      "stargazers_count": 3529,
+      "forks_count": 541,
+      "open_issues_count": 83,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -140,7 +151,7 @@
         "wechat-minigame"
       ],
       "created_at": "2026-11-25T10:35:45Z",
-      "updated_at": "2026-11-28T23:26:39Z",
+      "updated_at": "2026-11-29T23:46:21Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
@@ -148,38 +159,27 @@
       "readme_snippet": "The First Super Game Agent — Open-Source Full-Stack AI Game Studio\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \nQuick Start · Agents · Playable Templates · Why OpenGame · Publish &amp; Monetize · Setup &amp; MCP · Community\nEnglish · 简体中文 · 日本語\nIntroducing OpenGame\nOpenGame is the first open-source Super Game Agen"
     },
     {
-      "id": 1471422729,
-      "full_name": "alesha-pro/llm.asm",
-      "name": "llm.asm",
+      "id": 1470579726,
+      "full_name": "fxceless/victory-fork",
+      "name": "victory-fork",
       "owner": {
-        "login": "alesha-pro",
-        "avatar_url": "https://avatars.githubusercontent.com/u/68546545?v=4"
+        "login": "fxceless",
+        "avatar_url": "https://avatars.githubusercontent.com/u/36782933?v=4"
       },
-      "html_url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "language": "Assembly",
-      "stargazers_count": 2924,
-      "forks_count": 450,
-      "open_issues_count": 31,
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "llm",
-        "machine-learning",
-        "nasm",
-        "osdev",
-        "qwen",
-        "transformer",
-        "x86-64"
-      ],
-      "created_at": "2026-11-25T07:28:51Z",
-      "updated_at": "2026-11-28T23:24:32Z",
+      "html_url": "https://github.com/fxceless/victory-fork",
+      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "language": "Rust",
+      "stargazers_count": 3401,
+      "forks_count": 1014,
+      "open_issues_count": 1228,
+      "topics": [],
+      "created_at": "2026-11-24T18:02:37Z",
+      "updated_at": "2026-11-29T23:13:04Z",
       "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
+        "spdx_id": "GPL-3.0",
+        "key": "gpl-3.0"
       },
-      "readme_snippet": "llm.asm\nThree complete LLM projects written in 100% pure x86-64 NASM assembly.\nZero C, zero C++, zero Rust, zero libc, zero libm, zero runtime dependencies.\nAssembled directly with nasm and linked with ld. Every math kernel (expf, sincosf, RMSNorm, RoPE, SiLU, Softmax), AVX2+FMA+F16C GEMM/GEMV engin"
+      "readme_snippet": "VIctory fork\n**As of 27 November 2026 this repository is based on\nVIctory-NVIDIA by\ntrustno1-coder.** Its tree at commit\n959dcaf replaces this fork's own line of work.\nWhy. On the PC this fork was developed on (GeForce RTX 4070, 32 GB of\nRAM), VIctory-NVIDIA runs the title clearly better. In a 25-mi"
     },
     {
       "id": 1472124387,
@@ -190,67 +190,87 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/120629904?v=4"
       },
       "html_url": "https://github.com/Reukix/Reloc",
-      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "language": "Swift",
-      "stargazers_count": 2596,
-      "forks_count": 554,
+      "stargazers_count": 3277,
+      "forks_count": 697,
       "open_issues_count": 1,
       "topics": [],
       "created_at": "2026-11-25T17:29:48Z",
-      "updated_at": "2026-11-28T23:27:14Z",
+      "updated_at": "2026-11-29T23:45:39Z",
       "license": {
         "spdx_id": "AGPL-3.0",
         "key": "agpl-3.0"
       },
-      "readme_snippet": "Reloc\n  面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具\n  \n    基于 Swift 与 Objective-C 构建 · 支持简体中文、繁體中文、英文、日文与韩文 · 通过本机虚拟外设实现外设级定位注入\n  \n  \n    \n    \n    \n  \n---\n简介\nReloc 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用。应用直接通过系统 CoreAccessories 在本机创建虚拟外设连接与 iAP2 端点，完成 iAP2 链路同步、MFi-v3 鉴权及 NMEA-0183（$GPGGA / $GPRMC）报文流式下发，使系统以标准外设 GP"
+      "readme_snippet": "Reloc\n  面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具\n  \n    基于 Swift 与 Objective-C 构建 · 支持简体中文、繁體中文、英文、日文、韩文与阿拉伯文 · 通过本机虚拟外设实现外设级定位注入\n  \n  \n    中文 · English · 日本語 · العربية\n  \n  \n    \n    \n    \n  \n---\n简介\nReloc 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用。应用直接通过系统 CoreAccessories 在本机创建虚拟外设连接与 iAP2 端点，完成 iAP2 链路同步、MFi-v3 鉴权及 "
     },
     {
-      "id": 1467519193,
-      "full_name": "os6/nospeaker",
-      "name": "nospeaker",
+      "id": 1468649172,
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "name": "100x-engineer-skill",
       "owner": {
-        "login": "os6",
-        "avatar_url": "https://avatars.githubusercontent.com/u/239950?v=4"
+        "login": "DeadInternetStudios",
+        "avatar_url": "https://avatars.githubusercontent.com/u/132347856?v=4"
       },
-      "html_url": "https://github.com/os6/nospeaker",
-      "description": "make your macbook's trackpad talk using its haptic motor",
-      "language": "Swift",
-      "stargazers_count": 2018,
-      "forks_count": 111,
-      "open_issues_count": 24,
+      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "language": "JavaScript",
+      "stargazers_count": 2302,
+      "forks_count": 295,
+      "open_issues_count": 1,
       "topics": [
-        "haptics",
-        "macos",
-        "swift",
-        "trackpad"
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
       ],
-      "created_at": "2026-11-22T12:05:54Z",
-      "updated_at": "2026-11-28T22:34:06Z",
+      "created_at": "2026-11-23T11:06:07Z",
+      "updated_at": "2026-11-29T23:32:03Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
-      "readme_snippet": "Mute your Mac. Your trackpad will still talk.\nThere's no speaker in a MacBook trackpad, just a small haptic motor that taps the glass so you feel a click.\nNO SPEAKER drives that motor up to 4,000 times a second, fast enough to make sound you can hear, and turns it\ninto a voice. It talks, sings, raps"
+      "readme_snippet": "100× ENGINEER SKILL\n  \n  \n  \n    \n    \n  \nNo more \"almost works\" agentic coding\n!status: beta\n*100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code.I use it to ship over 1,000 PRs to production every month, with a rollback rate below 2%.*\nEngli"
     },
     {
-      "id": 1467461515,
-      "full_name": "crhywun/g1-acq",
-      "name": "g1-acq",
+      "id": 1473500322,
+      "full_name": "gary23w/f-ck_data_brokers",
+      "name": "f-ck_data_brokers",
       "owner": {
-        "login": "crhywun",
-        "avatar_url": "https://avatars.githubusercontent.com/u/38809664?v=4"
+        "login": "gary23w",
+        "avatar_url": "https://avatars.githubusercontent.com/u/61893883?v=4"
       },
-      "html_url": "https://github.com/crhywun/g1-acq",
-      "description": null,
-      "language": "JavaScript",
-      "stargazers_count": 1861,
-      "forks_count": 428,
-      "open_issues_count": 9,
-      "topics": [],
-      "created_at": "2026-11-22T10:53:17Z",
-      "updated_at": "2026-11-28T22:02:10Z",
-      "license": null,
-      "readme_snippet": "g1-acq\n> 💬 AI羊毛交流群:https://t.me/muihbb —— 交流 AI 优惠、订阅羊毛\nGoogle One（iOS）订阅入口的商品 ID 改写与采集工具，适用于 Shadowrocket / 小火箭。\nv7.13.0 主模块为 G1 ACQ SKU 管理，共五套预制模板；「1 元 Pro · 月付源核对」改用两条月付 exact：旧 Pro 月付 g1.ios.2tb.ai.m 与已采集的 AI 月付候选 g1.ios.ai.2tb.m.ip_3mo_75p.acq，目标均为裸 ID com.google.gemini.2tb.ai.m.3month_ip_99p。"
+      "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
+      "stargazers_count": 1929,
+      "forks_count": 216,
+      "open_issues_count": 17,
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "created_at": "2026-11-26T17:53:07Z",
+      "updated_at": "2026-11-29T23:45:08Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "f*ck_data_brokers.py\nI remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride.\nAll I want to do is help people. In the world of AI, that has become next to impossible. From where I sit, data brokers have ramped up production almost 1000x since GPT-4 "
     }
   ]
 }
