@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-06T23:59:32.245Z",
-  "query_date_range": "2026-11-29 ~ 2026-12-06",
-  "total_found": 2605751,
+  "updated_at": "2026-12-08T06:00:26.121Z",
+  "query_date_range": "2026-12-01 ~ 2026-12-08",
+  "total_found": 2264965,
   "count": 9,
   "repos": [
     {
       "id": 1481116531,
-      "full_name": "wrong-nebula/forma",
-      "name": "forma",
+      "full_name": "wrong-nebula/sculta",
+      "name": "sculta",
       "owner": {
         "login": "wrong-nebula",
         "avatar_url": "https://avatars.githubusercontent.com/u/263823322?v=4"
       },
-      "html_url": "https://github.com/wrong-nebula/forma",
+      "html_url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
-      "stargazers_count": 11189,
-      "forks_count": 902,
-      "open_issues_count": 135,
+      "stargazers_count": 13057,
+      "forks_count": 1057,
+      "open_issues_count": 132,
       "topics": [
         "3d",
         "3mf",
@@ -29,35 +29,35 @@
         "step"
       ],
       "created_at": "2026-12-02T18:09:07Z",
-      "updated_at": "2026-12-06T23:58:44Z",
+      "updated_at": "2026-12-08T05:59:53Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
       },
-      "readme_snippet": "Forma\nA ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.\n  \nForma replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop "
+      "readme_snippet": "Sculta\nA ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.\n  \nSculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB deskto"
     },
     {
       "id": 1484590534,
-      "full_name": "gamingwithhomie/larp",
+      "full_name": "larpcity/larp",
       "name": "larp",
       "owner": {
-        "login": "gamingwithhomie",
-        "avatar_url": "https://avatars.githubusercontent.com/u/91866336?v=4"
+        "login": "larpcity",
+        "avatar_url": "https://avatars.githubusercontent.com/u/365798485?v=4"
       },
-      "html_url": "https://github.com/gamingwithhomie/larp",
+      "html_url": "https://github.com/larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "language": "HLSL",
-      "stargazers_count": 5728,
-      "forks_count": 1038,
-      "open_issues_count": 1240,
+      "stargazers_count": 9849,
+      "forks_count": 1716,
+      "open_issues_count": 899,
       "topics": [],
       "created_at": "2026-12-05T11:09:19Z",
-      "updated_at": "2026-12-06T23:58:54Z",
+      "updated_at": "2026-12-08T05:59:11Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
       },
-      "readme_snippet": "larp (Community Enhanced Fork)\nA modified version of VIctory, a\ncompatibility layer that runs an Xbox Series title natively on Windows from\nfiles the user supplies.\nThis repository contains no game files, code or assets. You need your own\ncopy of the game. It is not affiliated with or endorsed by th"
+      "readme_snippet": "LarpCity (larp)\nLarpCity is a modified version of VIctory, a\ncompatibility layer that runs an Xbox Series title natively on Windows from\nfiles the user supplies. LarpCity is its own project: it is not CNF's original larp (\"CNF-Larp\", the base it started from, see Credits) and not one of the other fo"
     },
     {
       "id": 1480450111,
@@ -70,12 +70,12 @@
       "html_url": "https://github.com/mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "language": "C++",
-      "stargazers_count": 4433,
-      "forks_count": 284,
-      "open_issues_count": 34,
+      "stargazers_count": 5213,
+      "forks_count": 335,
+      "open_issues_count": 58,
       "topics": [],
       "created_at": "2026-12-02T08:36:55Z",
-      "updated_at": "2026-12-06T23:56:00Z",
+      "updated_at": "2026-12-08T05:57:26Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
@@ -83,52 +83,61 @@
       "readme_snippet": "WSM\nWindows Subsystem for macOSLike WSL — but for macOS apps.\n  \nWSM brings macOS applications to your Windows desktop. Inspired by the convenience of WSL, it manages a virtualized macOS runtime in the background and presents supported apps in their own windows alongside your Windows applications.\nA"
     },
     {
-      "id": 1479971891,
-      "full_name": "openai/mcpfs",
-      "name": "mcpfs",
+      "id": 1485412935,
+      "full_name": "HKUDS/Game-Anything",
+      "name": "Game-Anything",
       "owner": {
-        "login": "openai",
-        "avatar_url": "https://avatars.githubusercontent.com/u/14957082?v=4"
+        "login": "HKUDS",
+        "avatar_url": "https://avatars.githubusercontent.com/u/118165258?v=4"
       },
-      "html_url": "https://github.com/openai/mcpfs",
-      "description": "MCP Filesystem Tools",
-      "language": "Rust",
-      "stargazers_count": 2551,
-      "forks_count": 139,
-      "open_issues_count": 36,
-      "topics": [],
-      "created_at": "2026-12-01T22:52:12Z",
-      "updated_at": "2026-12-06T23:59:09Z",
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "key": "apache-2.0"
-      },
-      "readme_snippet": "mcpfs\nExpose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input.\nmcpfs is a develop"
-    },
-    {
-      "id": 1477558518,
-      "full_name": "ibelick/skills",
-      "name": "skills",
-      "owner": {
-        "login": "ibelick",
-        "avatar_url": "https://avatars.githubusercontent.com/u/14288396?v=4"
-      },
-      "html_url": "https://github.com/ibelick/skills",
-      "description": "Making things with agents.",
-      "language": "Markdown",
-      "stargazers_count": 1722,
-      "forks_count": 65,
-      "open_issues_count": 1,
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "stargazers_count": 2786,
+      "forks_count": 277,
+      "open_issues_count": 10,
       "topics": [
-        "skills"
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
       ],
-      "created_at": "2026-11-30T08:15:42Z",
-      "updated_at": "2026-12-06T23:58:13Z",
+      "created_at": "2026-12-06T05:12:35Z",
+      "updated_at": "2026-12-08T05:59:20Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
-      "readme_snippet": "!Skills\nSkills\nMaking things with agents.\nBrowse them on UI Skills.\nInstall\nFrom a local checkout, run npx skills add . in the repo root.\nSkills\n- extract-taste — Turn a site, image or video into a canvas of its taste: palette, fonts, type and key elements, rebuilt in real code.\n- session-reels — Tu"
+      "readme_snippet": "English · 简体中文\nGame-Anything: Play Games. Learn Anything\nTurn anything you want to learn into an interactive game—with AI.\n\"寓教于乐，玩中学，学中玩\"\n AGX: Agent-native Gaming Platform for Learning\n![Node.js 20.10 or later]node-requirement] [![Python 3.10 or later]python-requirement] [![CI workflow]ci-workflow]"
+    },
+    {
+      "id": 1484365786,
+      "full_name": "MiniMax-AI/MFlashKV",
+      "name": "MFlashKV",
+      "owner": {
+        "login": "MiniMax-AI",
+        "avatar_url": "https://avatars.githubusercontent.com/u/194880281?v=4"
+      },
+      "html_url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": null,
+      "language": "C++",
+      "stargazers_count": 1871,
+      "forks_count": 152,
+      "open_issues_count": 3,
+      "topics": [],
+      "created_at": "2026-12-05T06:13:39Z",
+      "updated_at": "2026-12-08T05:56:20Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "MFlashKV\nRead the paper (PDF)\nMFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue pair. Applications group requests by link and enqueue two stages on a native stream. The accelerator issues the first wave during submit and drains the batc"
     },
     {
       "id": 1481287807,
@@ -141,12 +150,12 @@
       "html_url": "https://github.com/luka0x12/Lyra",
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "language": "Python",
-      "stargazers_count": 1715,
-      "forks_count": 194,
+      "stargazers_count": 1832,
+      "forks_count": 216,
       "open_issues_count": 8,
       "topics": [],
       "created_at": "2026-12-02T20:52:39Z",
-      "updated_at": "2026-12-06T23:26:16Z",
+      "updated_at": "2026-12-08T05:44:57Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
@@ -154,101 +163,70 @@
       "readme_snippet": "Lyra-326M\nA 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens, on a single NVIDIA RTX 3060 Ti (8 GB VRAM), by a 14-year-old in Serbia.\nThis repository contains the complete pipeline: data streaming, pretraining, supervised fine-tuning (SFT), and the custom terminal chat int"
     },
     {
-      "id": 1483664307,
-      "full_name": "okimesem1983/blender-ai-mcp-addon",
-      "name": "blender-ai-mcp-addon",
+      "id": 1482853152,
+      "full_name": "xikhar/pixelcore",
+      "name": "pixelcore",
       "owner": {
-        "login": "okimesem1983",
-        "avatar_url": "https://avatars.githubusercontent.com/u/356377441?v=4"
+        "login": "xikhar",
+        "avatar_url": "https://avatars.githubusercontent.com/u/215908419?v=4"
       },
-      "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "language": null,
-      "stargazers_count": 1575,
-      "forks_count": 4,
-      "open_issues_count": 39,
-      "topics": [
-        "ai-agents",
-        "ai-assistant",
-        "blender",
-        "blender-addon",
-        "blender-ai",
-        "blender-automation",
-        "blender-mcp",
-        "blender-plugin",
-        "blender-scripting",
-        "bpy",
-        "chatgpt",
-        "claude",
-        "gemini",
-        "llm",
-        "mcp",
-        "mcp-for-blender",
-        "mcp-server",
-        "model-context-protocol",
-        "ollama",
-        "opencode"
-      ],
-      "created_at": "2026-12-04T15:18:15Z",
-      "updated_at": "2026-12-06T23:51:11Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "mcp-for-blender-pro\nYour Blender scene. Your AI models. One creative workspace.\nAn AI assistant for Blender that can inspect your scene, build objects, edit materials, find assets and carry out multi-step workflows—with a visual chat workspace and a built-in Model Context Protocol (MCP) server.\n!Ble"
-    },
-    {
-      "id": 1479234983,
-      "full_name": "paipiange/uncensored-nsfw-ai-zh",
-      "name": "uncensored-nsfw-ai-zh",
-      "owner": {
-        "login": "paipiange",
-        "avatar_url": "https://avatars.githubusercontent.com/u/133310917?v=4"
-      },
-      "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "language": "HTML",
-      "stargazers_count": 1289,
-      "forks_count": 264,
-      "open_issues_count": 0,
+      "html_url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "stargazers_count": 1595,
+      "forks_count": 144,
+      "open_issues_count": 4,
       "topics": [],
-      "created_at": "2026-12-01T11:45:03Z",
-      "updated_at": "2026-12-06T19:54:22Z",
+      "created_at": "2026-12-04T00:52:37Z",
+      "updated_at": "2026-12-08T05:55:22Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
-      "readme_snippet": "无审查 NSFW AI 工具导航（八语完整开源版）\n> 18+ 提示与底线说明：本项目面向成年开发者与 AI 创作者，收录 64 款无审查 AI 图像、视频与大语言模型工具，以及 8 款主流开源模型的本地部署参数与示例教程。不收录任何涉及未成年人、未经同意的真实人物换脸/深度伪造（Deepfake）、脱衣（Undress / Nudify）应用及盗版内容。\n- 在线体验（GitHub Pages）：https://paipiange.github.io/uncensored-nsfw-ai-zh/\n- 开源仓库：https://github.com/paipiange/uncensored-n"
+      "readme_snippet": "pixelcore\nAn Agent Skill for making lit, layered, living pixel art: games, films and seamless loops, stills, posters, UI\nscreens and animated characters, for any subject, from whatever you bring (words alone, a photo, a painting, pixel\nart, a rough sketch, a screenshot of your own game, a clip), at "
     },
     {
-      "id": 1477787589,
-      "full_name": "Futureppo/fuck_baidunetdisk",
-      "name": "fuck_baidunetdisk",
+      "id": 1483794163,
+      "full_name": "google-deepmind/formal-papers",
+      "name": "formal-papers",
       "owner": {
-        "login": "Futureppo",
-        "avatar_url": "https://avatars.githubusercontent.com/u/180109455?v=4"
+        "login": "google-deepmind",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8596759?v=4"
       },
-      "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "description": "去你妈的限速，百度网盘不限速下载！",
-      "language": "Go",
-      "stargazers_count": 1272,
-      "forks_count": 326,
-      "open_issues_count": 2,
-      "topics": [
-        "baidu",
-        "baidu-api",
-        "baidu-netdisk",
-        "baidu-pan",
-        "baidunetdisk",
-        "baidupan"
-      ],
-      "created_at": "2026-11-30T11:52:19Z",
-      "updated_at": "2026-12-06T23:48:26Z",
+      "html_url": "https://github.com/google-deepmind/formal-papers",
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "language": "Lean",
+      "stargazers_count": 1313,
+      "forks_count": 154,
+      "open_issues_count": 37,
+      "topics": [],
+      "created_at": "2026-12-04T17:14:54Z",
+      "updated_at": "2026-12-08T05:59:03Z",
       "license": {
-        "spdx_id": "NOASSERTION",
-        "key": "other"
+        "spdx_id": "Apache-2.0",
+        "key": "apache-2.0"
       },
-      "readme_snippet": "fuck_baidunetdisk\n  Baidu Netdisk client accelerated download tool\n  Unlimited acceleration tickets · Unlimited acceleration time\n  Project ·\n  Releases ·\n  License\n  \n  \n  \n  \n  \n  简体中文 | English | 日本語\n---\n> [!WARNING]\n> Read before use: This tool installs a local CA certificate, modifies the clien"
+      "readme_snippet": "Formal Papers & PaperLib\nFormal Papers is an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib, a shared library of reusable definitions, structures, and theorems.\nFormalizing a research paper often requires developing background theory "
+    },
+    {
+      "id": 1481773725,
+      "full_name": "MiniMax-AI/MiniMax-M4",
+      "name": "MiniMax-M4",
+      "owner": {
+        "login": "MiniMax-AI",
+        "avatar_url": "https://avatars.githubusercontent.com/u/194880281?v=4"
+      },
+      "html_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "description": null,
+      "language": null,
+      "stargazers_count": 1201,
+      "forks_count": 54,
+      "open_issues_count": 4,
+      "topics": [],
+      "created_at": "2026-12-03T07:05:26Z",
+      "updated_at": "2026-12-08T05:47:38Z",
+      "license": null,
+      "readme_snippet": "Release Status\nWe will release the weights soon.\nIntroducing MiniMax M4.\nMiniMax-M4 Technical Report (PDF)\nWe present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with\n2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To con-\nti"
     }
   ]
 }
