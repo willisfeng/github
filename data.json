@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T03:25:06.206Z",
-  "query_date_range": "2026-12-02 ~ 2026-12-09",
-  "total_found": 2214548,
+  "updated_at": "2026-12-10T07:25:41.550Z",
+  "query_date_range": "2026-12-03 ~ 2026-12-10",
+  "total_found": 2266291,
   "count": 9,
   "repos": [
     {
@@ -15,12 +15,12 @@
       "html_url": "https://github.com/larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "language": "HLSL",
-      "stargazers_count": 12308,
-      "forks_count": 2048,
-      "open_issues_count": 1212,
+      "stargazers_count": 14690,
+      "forks_count": 2347,
+      "open_issues_count": 1663,
       "topics": [],
       "created_at": "2026-12-05T11:09:19Z",
-      "updated_at": "2026-12-09T03:23:53Z",
+      "updated_at": "2026-12-10T07:24:39Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
@@ -38,9 +38,9 @@
       "html_url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stargazers_count": 3642,
-      "forks_count": 380,
-      "open_issues_count": 9,
+      "stargazers_count": 5247,
+      "forks_count": 484,
+      "open_issues_count": 5,
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -54,12 +54,38 @@
         "rl-environment"
       ],
       "created_at": "2026-12-06T05:12:35Z",
-      "updated_at": "2026-12-09T03:23:31Z",
+      "updated_at": "2026-12-10T07:25:07Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "English · 简体中文\nGame-Anything: Play Games. Learn Anything\nTurn anything you want to learn into an interactive game—with AI.\n\"寓教于乐，玩中学，学中玩\"\n AGX: Agent-native Gaming Platform for Learning\n![Node.js 20.10 or later]node-requirement] [![Python 3.10 or later]python-requirement] [![CI workflow]ci-workflow]"
+    },
+    {
+      "id": 1488329923,
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "name": "awesome-claude-trading",
+      "owner": {
+        "login": "RitOnchain",
+        "avatar_url": "https://avatars.githubusercontent.com/u/184302462?v=4"
+      },
+      "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "language": "Python",
+      "stargazers_count": 3975,
+      "forks_count": 581,
+      "open_issues_count": 11,
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ],
+      "created_at": "2026-12-08T10:52:45Z",
+      "updated_at": "2026-12-10T07:24:36Z",
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "key": "other"
+      },
+      "readme_snippet": "English · 简体中文 · 日本語\n  \n    \n    \n  \n🗺️ Learning map &nbsp;·&nbsp;\n📈 Strategies &nbsp;·&nbsp;\n🧪 Code &nbsp;·&nbsp;\n🤖 Claude &nbsp;·&nbsp;\n🧯 Backtesting &nbsp;·&nbsp;\n🪙 On-chain &nbsp;·&nbsp;\n🎯 Interviews\n⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a ne"
     },
     {
       "id": 1484365786,
@@ -72,122 +98,17 @@
       "html_url": "https://github.com/MiniMax-AI/MFlashKV",
       "description": null,
       "language": "C++",
-      "stargazers_count": 2423,
-      "forks_count": 208,
-      "open_issues_count": 7,
+      "stargazers_count": 2732,
+      "forks_count": 271,
+      "open_issues_count": 14,
       "topics": [],
       "created_at": "2026-12-05T06:13:39Z",
-      "updated_at": "2026-12-09T03:20:49Z",
+      "updated_at": "2026-12-10T07:25:06Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "MFlashKV\nRead the paper (PDF)\nMFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue pair. Applications group requests by link and enqueue two stages on a native stream. The accelerator issues the first wave during submit and drains the batc"
-    },
-    {
-      "id": 1482853152,
-      "full_name": "xikhar/pixelcore",
-      "name": "pixelcore",
-      "owner": {
-        "login": "xikhar",
-        "avatar_url": "https://avatars.githubusercontent.com/u/215908419?v=4"
-      },
-      "html_url": "https://github.com/xikhar/pixelcore",
-      "description": "An Agent Skill for making pixel art games and animations",
-      "language": "JavaScript",
-      "stargazers_count": 2004,
-      "forks_count": 170,
-      "open_issues_count": 4,
-      "topics": [],
-      "created_at": "2026-12-04T00:52:37Z",
-      "updated_at": "2026-12-09T03:24:33Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "pixelcore\nAn Agent Skill for making lit, layered, living pixel art: games, films and seamless loops, stills, posters, UI\nscreens and animated characters, for any subject, from whatever you bring (words alone, a photo, a painting, pixel\nart, a rough sketch, a screenshot of your own game, a clip), at "
-    },
-    {
-      "id": 1483794163,
-      "full_name": "google-deepmind/formal-papers",
-      "name": "formal-papers",
-      "owner": {
-        "login": "google-deepmind",
-        "avatar_url": "https://avatars.githubusercontent.com/u/8596759?v=4"
-      },
-      "html_url": "https://github.com/google-deepmind/formal-papers",
-      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-      "language": "Lean",
-      "stargazers_count": 1420,
-      "forks_count": 166,
-      "open_issues_count": 3,
-      "topics": [],
-      "created_at": "2026-12-04T17:14:54Z",
-      "updated_at": "2026-12-09T03:05:18Z",
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "key": "apache-2.0"
-      },
-      "readme_snippet": "Formal Papers & PaperLib\nFormal Papers is an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib, a shared library of reusable definitions, structures, and theorems.\nFormalizing a research paper often requires developing background theory "
-    },
-    {
-      "id": 1486665636,
-      "full_name": "sai2fast/zword",
-      "name": "zword",
-      "owner": {
-        "login": "sai2fast",
-        "avatar_url": "https://avatars.githubusercontent.com/u/87082093?v=4"
-      },
-      "html_url": "https://github.com/sai2fast/zword",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "language": "Rust",
-      "stargazers_count": 1374,
-      "forks_count": 154,
-      "open_issues_count": 30,
-      "topics": [],
-      "created_at": "2026-12-07T06:58:03Z",
-      "updated_at": "2026-12-09T03:24:25Z",
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "key": "apache-2.0"
-      },
-      "readme_snippet": "The reverse engineering engine built for AI agents.\n  Decompile whole binaries in seconds. Every answer is backed by the original bytes.\n  \n  \n  \n  \n  Quick start ·\n  Agents ·\n  Terminal ·\n  Formats ·\n  Benchmarks ·\n  Docs\n---\nZword reads executables, libraries, firmware and app packages. It finds t"
-    },
-    {
-      "id": 1485318130,
-      "full_name": "atomsprout/vphone-windows",
-      "name": "vphone-windows",
-      "owner": {
-        "login": "atomsprout",
-        "avatar_url": "https://avatars.githubusercontent.com/u/355637793?v=4"
-      },
-      "html_url": "https://github.com/atomsprout/vphone-windows",
-      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "language": "PowerShell",
-      "stargazers_count": 1309,
-      "forks_count": 141,
-      "open_issues_count": 8,
-      "topics": [
-        "arm64",
-        "emulator",
-        "ios",
-        "iphone",
-        "metal",
-        "qemu",
-        "reverse-engineering",
-        "tcg",
-        "virtualization",
-        "vphone",
-        "vulkan",
-        "windows"
-      ],
-      "created_at": "2026-12-06T02:37:02Z",
-      "updated_at": "2026-12-09T03:10:23Z",
-      "license": {
-        "spdx_id": "NOASSERTION",
-        "key": "other"
-      },
-      "readme_snippet": "vphone-windows\nEnglish | 简体中文\nSite · Documentation · How it works · FAQ · Videos: iPhone Duo, iPhone 16\nRun a full iOS 27 virtual iPhone as a normal windowed app on x86-64 Windows, with the screen\nrendered by the host GPU.\n  \n  \n  \n  \n  \n  \n  \n  iPhone 16 (top) and iPhone Duo, folded and unfolded (b"
     },
     {
       "id": 1484743156,
@@ -200,12 +121,12 @@
       "html_url": "https://github.com/Covex-Code/covex-neuron",
       "description": null,
       "language": "Python",
-      "stargazers_count": 1259,
-      "forks_count": 648,
+      "stargazers_count": 2522,
+      "forks_count": 1267,
       "open_issues_count": 2,
       "topics": [],
       "created_at": "2026-12-05T14:06:06Z",
-      "updated_at": "2026-12-08T17:19:29Z",
+      "updated_at": "2026-12-10T07:25:06Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
@@ -213,24 +134,100 @@
       "readme_snippet": "COVEX Neuron is a throughput-optimized fork of vllm-project/vllm-neuron by Covex for AWS Trainium (git clone https://github.com/Covex-Code/covex-neuron.git && cd covex-neuron && pip install --extra-index-url=https://pip.repos.neuron.amazonaws.com -e .). Only changes verified at ≥5% faster than stock"
     },
     {
-      "id": 1481773725,
-      "full_name": "MiniMax-AI/MiniMax-M4",
-      "name": "MiniMax-M4",
+      "id": 1489890511,
+      "full_name": "tiann/iDroid",
+      "name": "iDroid",
       "owner": {
-        "login": "MiniMax-AI",
-        "avatar_url": "https://avatars.githubusercontent.com/u/194880281?v=4"
+        "login": "tiann",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4233744?v=4"
       },
-      "html_url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "description": null,
-      "language": null,
-      "stargazers_count": 1232,
-      "forks_count": 56,
-      "open_issues_count": 4,
+      "html_url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "language": "C++",
+      "stargazers_count": 2490,
+      "forks_count": 403,
+      "open_issues_count": 38,
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ],
+      "created_at": "2026-12-09T12:52:57Z",
+      "updated_at": "2026-12-10T07:24:59Z",
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "key": "gpl-3.0"
+      },
+      "readme_snippet": "iDroid\niDroid runs the user space of an unmodified iOS firmware on Android: launchd, about two\nhundred daemons, backboardd and SpringBoard, up to the Home Screen. The firmware's code\nruns natively on the Android device's arm64 CPU, inside an ordinary app, without root.\nThere is no CPU emulation and "
+    },
+    {
+      "id": 1482853152,
+      "full_name": "xikhar/pixelcore",
+      "name": "pixelcore",
+      "owner": {
+        "login": "xikhar",
+        "avatar_url": "https://avatars.githubusercontent.com/u/215908419?v=4"
+      },
+      "html_url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "stargazers_count": 2311,
+      "forks_count": 195,
+      "open_issues_count": 5,
       "topics": [],
-      "created_at": "2026-12-03T07:05:26Z",
-      "updated_at": "2026-12-09T03:20:28Z",
-      "license": null,
-      "readme_snippet": "Release Status\nWe will release the weights soon.\nIntroducing MiniMax M4.\nMiniMax-M4 Technical Report (PDF)\nWe present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with\n2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To con-\nti"
+      "created_at": "2026-12-04T00:52:37Z",
+      "updated_at": "2026-12-10T07:21:24Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "pixelcore\nAn Agent Skill for making lit, layered, living pixel art: games, films and seamless loops, stills, posters, UI\nscreens and animated characters, for any subject, from whatever you bring (words alone, a photo, a painting, pixel\nart, a rough sketch, a screenshot of your own game, a clip), at "
+    },
+    {
+      "id": 1486665636,
+      "full_name": "sai2fast/zword",
+      "name": "zword",
+      "owner": {
+        "login": "sai2fast",
+        "avatar_url": "https://avatars.githubusercontent.com/u/87082093?v=4"
+      },
+      "html_url": "https://github.com/sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "language": "Rust",
+      "stargazers_count": 1936,
+      "forks_count": 235,
+      "open_issues_count": 30,
+      "topics": [],
+      "created_at": "2026-12-07T06:58:03Z",
+      "updated_at": "2026-12-10T07:23:10Z",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "key": "apache-2.0"
+      },
+      "readme_snippet": "The reverse engineering engine built for AI agents.\n  Decompile whole binaries in seconds. Every answer is backed by the original bytes.\n  \n  \n  \n  \n  Quick start ·\n  Agents ·\n  Terminal ·\n  Formats ·\n  Benchmarks ·\n  Docs\n---\nZword reads executables, libraries, firmware and app packages. It finds t"
+    },
+    {
+      "id": 1485631459,
+      "full_name": "QwinkleTee/fastsh",
+      "name": "fastsh",
+      "owner": {
+        "login": "QwinkleTee",
+        "avatar_url": "https://avatars.githubusercontent.com/u/235264856?v=4"
+      },
+      "html_url": "https://github.com/QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "language": "Rust",
+      "stargazers_count": 1744,
+      "forks_count": 103,
+      "open_issues_count": 21,
+      "topics": [],
+      "created_at": "2026-12-06T10:15:16Z",
+      "updated_at": "2026-12-10T07:17:00Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "fastsh\nRun AI coding agents on Windows at Linux speed — in one standalone .exe.\n---\nWhy AI Agents Are Slow on Windows\nAI coding agents are significantly slower on Windows than on Linux for two direct technical reasons:\n1. Every command starts a new shell process. Each tool call launches a new PowerS"
     }
   ]
 }
