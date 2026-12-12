@@ -1,32 +1,9 @@
 {
-  "updated_at": "2026-12-11T08:59:19.947Z",
-  "query_date_range": "2026-12-04 ~ 2026-12-11",
-  "total_found": 2307100,
+  "updated_at": "2026-12-12T09:14:48.990Z",
+  "query_date_range": "2026-12-05 ~ 2026-12-12",
+  "total_found": 2321317,
   "count": 9,
   "repos": [
-    {
-      "id": 1484590534,
-      "full_name": "larpcity/larp",
-      "name": "larp",
-      "owner": {
-        "login": "larpcity",
-        "avatar_url": "https://avatars.githubusercontent.com/u/365798485?v=4"
-      },
-      "html_url": "https://github.com/larpcity/larp",
-      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-      "language": "HLSL",
-      "stargazers_count": 15787,
-      "forks_count": 2513,
-      "open_issues_count": 1645,
-      "topics": [],
-      "created_at": "2026-12-05T11:09:19Z",
-      "updated_at": "2026-12-11T08:58:09Z",
-      "license": {
-        "spdx_id": "GPL-3.0",
-        "key": "gpl-3.0"
-      },
-      "readme_snippet": "LarpCity (larp)\nLarpCity is a modified version of VIctory, a\ncompatibility layer that runs an Xbox Series title natively on Windows from\nfiles the user supplies. LarpCity is its own project: it is not CNF's original larp (\"CNF-Larp\", the base it started from, see Credits) and not one of the other fo"
-    },
     {
       "id": 1489890511,
       "full_name": "tiann/iDroid",
@@ -38,16 +15,16 @@
       "html_url": "https://github.com/tiann/iDroid",
       "description": "Open an app. You're in iOS.",
       "language": "C++",
-      "stargazers_count": 6118,
-      "forks_count": 696,
-      "open_issues_count": 80,
+      "stargazers_count": 8884,
+      "forks_count": 939,
+      "open_issues_count": 307,
       "topics": [
         "android",
         "ios",
         "virtual-machine"
       ],
       "created_at": "2026-12-09T12:52:57Z",
-      "updated_at": "2026-12-11T08:58:28Z",
+      "updated_at": "2026-12-12T09:14:20Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
@@ -65,9 +42,9 @@
       "html_url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stargazers_count": 5996,
-      "forks_count": 560,
-      "open_issues_count": 16,
+      "stargazers_count": 6325,
+      "forks_count": 590,
+      "open_issues_count": 23,
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -81,122 +58,12 @@
         "rl-environment"
       ],
       "created_at": "2026-12-06T05:12:35Z",
-      "updated_at": "2026-12-11T08:56:52Z",
+      "updated_at": "2026-12-12T09:10:55Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "English · 简体中文\nGame-Anything: Play Games. Learn Anything\nTurn anything you want to learn into an interactive game—with AI.\n\"寓教于乐，玩中学，学中玩\"\n AGX: Agent-native Gaming Platform for Learning\n![Node.js 20.10 or later]node-requirement] [![Python 3.10 or later]python-requirement] [![CI workflow]ci-workflow]"
-    },
-    {
-      "id": 1488329923,
-      "full_name": "RitOnchain/awesome-claude-trading",
-      "name": "awesome-claude-trading",
-      "owner": {
-        "login": "RitOnchain",
-        "avatar_url": "https://avatars.githubusercontent.com/u/184302462?v=4"
-      },
-      "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
-      "language": "Python",
-      "stargazers_count": 4260,
-      "forks_count": 633,
-      "open_issues_count": 14,
-      "topics": [
-        "algorithmic-trading",
-        "claude"
-      ],
-      "created_at": "2026-12-08T10:52:45Z",
-      "updated_at": "2026-12-11T08:52:41Z",
-      "license": {
-        "spdx_id": "NOASSERTION",
-        "key": "other"
-      },
-      "readme_snippet": "English · 简体中文 · 日本語\n  \n    \n    \n  \n🗺️ Learning map &nbsp;·&nbsp;\n📈 Strategies &nbsp;·&nbsp;\n🧪 Code &nbsp;·&nbsp;\n🤖 Claude &nbsp;·&nbsp;\n🧯 Backtesting &nbsp;·&nbsp;\n🪙 On-chain &nbsp;·&nbsp;\n🎯 Interviews\n⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a ne"
-    },
-    {
-      "id": 1490501084,
-      "full_name": "51bodila/quant-trading-math",
-      "name": "quant-trading-math",
-      "owner": {
-        "login": "51bodila",
-        "avatar_url": "https://avatars.githubusercontent.com/u/360441996?v=4"
-      },
-      "html_url": "https://github.com/51bodila/quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "language": "Python",
-      "stargazers_count": 3102,
-      "forks_count": 711,
-      "open_issues_count": 3,
-      "topics": [
-        "algorithmic-trading",
-        "black-scholes",
-        "python",
-        "quant",
-        "quant-interview",
-        "quantitative-finance"
-      ],
-      "created_at": "2026-12-09T22:03:13Z",
-      "updated_at": "2026-12-11T08:47:20Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "!Formulas\n!Functions\n!MCP\n!Tests\n!Deps\n---\n⚡ What is this?\nThe core math behind quant trading bots, in one repo. 10 levels, 50 formulas. For every formula you get:\n- 🧠 What it means, in one plain sentence\n- 💰 Where it makes money, with the arithmetic worked step by step\n- 🎯 How interviews test it"
-    },
-    {
-      "id": 1484743156,
-      "full_name": "Covex-Code/covex-neuron",
-      "name": "covex-neuron",
-      "owner": {
-        "login": "Covex-Code",
-        "avatar_url": "https://avatars.githubusercontent.com/u/361869142?v=4"
-      },
-      "html_url": "https://github.com/Covex-Code/covex-neuron",
-      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "language": "Python",
-      "stargazers_count": 3012,
-      "forks_count": 1523,
-      "open_issues_count": 4,
-      "topics": [
-        "aws-trainium",
-        "llm-inference",
-        "mixture-of-experts",
-        "neuron-sdk",
-        "nki",
-        "pytorch",
-        "vllm"
-      ],
-      "created_at": "2026-12-05T14:06:06Z",
-      "updated_at": "2026-12-11T08:58:17Z",
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "key": "apache-2.0"
-      },
-      "readme_snippet": "Open-source LLM inference engine for AWS Trainium, built on vLLM.\n  \n    Get Started &nbsp;·&nbsp;\n    Benchmarks &nbsp;·&nbsp;\n    Architecture &nbsp;·&nbsp;\n    Documentation\n  \n  \nCovex Neuron optimizes per-user token delivery on AWS Trainium as concurrency increases. Today it serves Amazon Ergo,"
-    },
-    {
-      "id": 1484365786,
-      "full_name": "MiniMax-AI/MFlashKV",
-      "name": "MFlashKV",
-      "owner": {
-        "login": "MiniMax-AI",
-        "avatar_url": "https://avatars.githubusercontent.com/u/194880281?v=4"
-      },
-      "html_url": "https://github.com/MiniMax-AI/MFlashKV",
-      "description": null,
-      "language": "C++",
-      "stargazers_count": 2934,
-      "forks_count": 294,
-      "open_issues_count": 20,
-      "topics": [],
-      "created_at": "2026-12-05T06:13:39Z",
-      "updated_at": "2026-12-11T08:57:08Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "MFlashKV\nRead the paper (PDF)\nMFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue pair. Applications group requests by link and enqueue two stages on a native stream. The accelerator issues the first wave during submit and drains the batc"
     },
     {
       "id": 1491559010,
@@ -209,9 +76,9 @@
       "html_url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stargazers_count": 2702,
-      "forks_count": 263,
-      "open_issues_count": 20,
+      "stargazers_count": 5352,
+      "forks_count": 533,
+      "open_issues_count": 38,
       "topics": [
         "abliterated",
         "cli",
@@ -228,12 +95,153 @@
         "uncensored-ai"
       ],
       "created_at": "2026-12-10T16:25:28Z",
-      "updated_at": "2026-12-11T08:58:00Z",
+      "updated_at": "2026-12-12T09:14:05Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "Your own uncensored AI on your computer or your phone. Free, offline and private: no account, no limits, no refusals.\n  One command checks your device, picks the best of hundreds of ranked models (uncensored builds next to the makers' originals), installs and tunes it. On a phone you get the exact f"
+    },
+    {
+      "id": 1488329923,
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "name": "awesome-claude-trading",
+      "owner": {
+        "login": "RitOnchain",
+        "avatar_url": "https://avatars.githubusercontent.com/u/184302462?v=4"
+      },
+      "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "language": "Python",
+      "stargazers_count": 4382,
+      "forks_count": 652,
+      "open_issues_count": 15,
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ],
+      "created_at": "2026-12-08T10:52:45Z",
+      "updated_at": "2026-12-12T09:09:03Z",
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "key": "other"
+      },
+      "readme_snippet": "English · 简体中文 · 日本語\n  \n    \n    \n  \n🗺️ Learning map &nbsp;·&nbsp;\n📈 Strategies &nbsp;·&nbsp;\n🧪 Code &nbsp;·&nbsp;\n🤖 Claude &nbsp;·&nbsp;\n🧯 Backtesting &nbsp;·&nbsp;\n🪙 On-chain &nbsp;·&nbsp;\n🎯 Interviews\n⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a ne"
+    },
+    {
+      "id": 1486230957,
+      "full_name": "skuza-oss/vodka",
+      "name": "vodka",
+      "owner": {
+        "login": "skuza-oss",
+        "avatar_url": "https://avatars.githubusercontent.com/u/343916803?v=4"
+      },
+      "html_url": "https://github.com/skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "language": "HLSL",
+      "stargazers_count": 4148,
+      "forks_count": 408,
+      "open_issues_count": 583,
+      "topics": [],
+      "created_at": "2026-12-06T21:12:44Z",
+      "updated_at": "2026-12-12T09:13:21Z",
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "key": "gpl-3.0"
+      },
+      "readme_snippet": "VODKA\n💬 Join VODKA on Fluxer · ☕ Support on Ko-fi\nVODKA (by skuza) is a high-performance standalone Windows x64 fork of larp, an Xbox Series compatibility layer. It runs the title from a copy you supply and focuses on pushing rendered frame rates, VRAM stability, and effortless PC setup.\nThis repos"
+    },
+    {
+      "id": 1490501084,
+      "full_name": "51bodila/quant-trading-math",
+      "name": "quant-trading-math",
+      "owner": {
+        "login": "51bodila",
+        "avatar_url": "https://avatars.githubusercontent.com/u/360441996?v=4"
+      },
+      "html_url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "language": "Python",
+      "stargazers_count": 3558,
+      "forks_count": 805,
+      "open_issues_count": 5,
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ],
+      "created_at": "2026-12-09T22:03:13Z",
+      "updated_at": "2026-12-12T09:13:31Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "!Formulas\n!Functions\n!MCP\n!Tests\n!Deps\n---\n⚡ What is this?\nThe core math behind quant trading bots, in one repo. 10 levels, 50 formulas. For every formula you get:\n- 🧠 What it means, in one plain sentence\n- 💰 Where it makes money, with the arithmetic worked step by step\n- 🎯 How interviews test it"
+    },
+    {
+      "id": 1489850156,
+      "full_name": "Misakago/langcore-live2d-studio",
+      "name": "langcore-live2d-studio",
+      "owner": {
+        "login": "Misakago",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114428061?v=4"
+      },
+      "html_url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "language": "TypeScript",
+      "stargazers_count": 2755,
+      "forks_count": 308,
+      "open_issues_count": 49,
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ],
+      "created_at": "2026-12-09T12:17:22Z",
+      "updated_at": "2026-12-12T09:14:07Z",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "key": "agpl-3.0"
+      },
+      "readme_snippet": "简体中文 ·\n  English ·\n  日本語 ·\n  한국어\n语核酱 Live2D Studio\n转头、眨眼、微笑，浏览器里的语核酱会跟着你动。她由一张设定图拆成 47 个图层。\n▶ 打开工作台　·　选择角色　·　快速开始　·　Discord\n点击加入 QQ 交流群 · 1137322972\n  \n  \n实机预览（桌面端 & 移动端）\n  \n  \n桌面端点左上角头像选角色，试试眨眼，再按 W 查看线框。手机端点底部的「表情」，可以边切换口型边看效果。\n高清截图 · 桌面端工作台　/　移动端工作台\n语核酱 · 城市全息闪卡\n  \n  ▶ 观看完整演示（12 秒 · MP4）\n桌宠模式 · 鼠"
+    },
+    {
+      "id": 1488556006,
+      "full_name": "QwenLM/Qwen-SVG",
+      "name": "Qwen-SVG",
+      "owner": {
+        "login": "QwenLM",
+        "avatar_url": "https://avatars.githubusercontent.com/u/141221163?v=4"
+      },
+      "html_url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": null,
+      "language": null,
+      "stargazers_count": 2744,
+      "forks_count": 101,
+      "open_issues_count": 5,
+      "topics": [],
+      "created_at": "2026-12-08T14:10:15Z",
+      "updated_at": "2026-12-12T09:08:19Z",
+      "license": null,
+      "readme_snippet": "📖 Chinese &nbsp;|&nbsp;\n  🌐 English\n  🏠 Homepage &nbsp;|&nbsp;\n  📝 Blog &nbsp;|&nbsp;\n  📄 Paper\nOverview\nA central challenge in multimodal intelligence is semantic alignment across modalities. Language conveys explicit meaning through symbols, vision records changes in space and time as pixels,"
     },
     {
       "id": 1486665636,
@@ -246,12 +254,12 @@
       "html_url": "https://github.com/sai2fast/zword",
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "language": "Rust",
-      "stargazers_count": 2338,
-      "forks_count": 281,
-      "open_issues_count": 19,
+      "stargazers_count": 2570,
+      "forks_count": 317,
+      "open_issues_count": 28,
       "topics": [],
       "created_at": "2026-12-07T06:58:03Z",
-      "updated_at": "2026-12-11T08:58:22Z",
+      "updated_at": "2026-12-12T09:13:04Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
