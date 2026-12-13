@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T09:14:48.990Z",
-  "query_date_range": "2026-12-05 ~ 2026-12-12",
-  "total_found": 2321317,
+  "updated_at": "2026-12-13T07:23:23.702Z",
+  "query_date_range": "2026-12-06 ~ 2026-12-13",
+  "total_found": 2274135,
   "count": 9,
   "repos": [
     {
@@ -15,55 +15,21 @@
       "html_url": "https://github.com/tiann/iDroid",
       "description": "Open an app. You're in iOS.",
       "language": "C++",
-      "stargazers_count": 8884,
-      "forks_count": 939,
-      "open_issues_count": 307,
+      "stargazers_count": 10544,
+      "forks_count": 1126,
+      "open_issues_count": 472,
       "topics": [
         "android",
         "ios",
         "virtual-machine"
       ],
       "created_at": "2026-12-09T12:52:57Z",
-      "updated_at": "2026-12-12T09:14:20Z",
+      "updated_at": "2026-12-13T07:22:39Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
       },
       "readme_snippet": "iDroid\n  Run unmodified iOS natively on Android, inside an ordinary app.\n  No flashing. No root. No CPU emulation.\n  Website ·\n  Download APK ·\n  Demo Video ·\n  Known Issues ·\n  Discussions\n---\niDroid runs an unmodified iOS system on Android — up to the Home Screen and apps — natively\non your phone'"
-    },
-    {
-      "id": 1485412935,
-      "full_name": "HKUDS/Game-Anything",
-      "name": "Game-Anything",
-      "owner": {
-        "login": "HKUDS",
-        "avatar_url": "https://avatars.githubusercontent.com/u/118165258?v=4"
-      },
-      "html_url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "language": "JavaScript",
-      "stargazers_count": 6325,
-      "forks_count": 590,
-      "open_issues_count": 23,
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
-      ],
-      "created_at": "2026-12-06T05:12:35Z",
-      "updated_at": "2026-12-12T09:10:55Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "English · 简体中文\nGame-Anything: Play Games. Learn Anything\nTurn anything you want to learn into an interactive game—with AI.\n\"寓教于乐，玩中学，学中玩\"\n AGX: Agent-native Gaming Platform for Learning\n![Node.js 20.10 or later]node-requirement] [![Python 3.10 or later]python-requirement] [![CI workflow]ci-workflow]"
     },
     {
       "id": 1491559010,
@@ -76,9 +42,9 @@
       "html_url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stargazers_count": 5352,
-      "forks_count": 533,
-      "open_issues_count": 38,
+      "stargazers_count": 5942,
+      "forks_count": 612,
+      "open_issues_count": 39,
       "topics": [
         "abliterated",
         "cli",
@@ -95,7 +61,7 @@
         "uncensored-ai"
       ],
       "created_at": "2026-12-10T16:25:28Z",
-      "updated_at": "2026-12-12T09:14:05Z",
+      "updated_at": "2026-12-13T07:21:53Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -113,43 +79,20 @@
       "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
       "language": "Python",
-      "stargazers_count": 4382,
-      "forks_count": 652,
-      "open_issues_count": 15,
+      "stargazers_count": 4471,
+      "forks_count": 661,
+      "open_issues_count": 17,
       "topics": [
         "algorithmic-trading",
         "claude"
       ],
       "created_at": "2026-12-08T10:52:45Z",
-      "updated_at": "2026-12-12T09:09:03Z",
+      "updated_at": "2026-12-13T07:15:20Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
       },
       "readme_snippet": "English · 简体中文 · 日本語\n  \n    \n    \n  \n🗺️ Learning map &nbsp;·&nbsp;\n📈 Strategies &nbsp;·&nbsp;\n🧪 Code &nbsp;·&nbsp;\n🤖 Claude &nbsp;·&nbsp;\n🧯 Backtesting &nbsp;·&nbsp;\n🪙 On-chain &nbsp;·&nbsp;\n🎯 Interviews\n⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a ne"
-    },
-    {
-      "id": 1486230957,
-      "full_name": "skuza-oss/vodka",
-      "name": "vodka",
-      "owner": {
-        "login": "skuza-oss",
-        "avatar_url": "https://avatars.githubusercontent.com/u/343916803?v=4"
-      },
-      "html_url": "https://github.com/skuza-oss/vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "language": "HLSL",
-      "stargazers_count": 4148,
-      "forks_count": 408,
-      "open_issues_count": 583,
-      "topics": [],
-      "created_at": "2026-12-06T21:12:44Z",
-      "updated_at": "2026-12-12T09:13:21Z",
-      "license": {
-        "spdx_id": "GPL-3.0",
-        "key": "gpl-3.0"
-      },
-      "readme_snippet": "VODKA\n💬 Join VODKA on Fluxer · ☕ Support on Ko-fi\nVODKA (by skuza) is a high-performance standalone Windows x64 fork of larp, an Xbox Series compatibility layer. It runs the title from a copy you supply and focuses on pushing rendered frame rates, VRAM stability, and effortless PC setup.\nThis repos"
     },
     {
       "id": 1490501084,
@@ -162,9 +105,9 @@
       "html_url": "https://github.com/51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "language": "Python",
-      "stargazers_count": 3558,
-      "forks_count": 805,
-      "open_issues_count": 5,
+      "stargazers_count": 3681,
+      "forks_count": 827,
+      "open_issues_count": 7,
       "topics": [
         "algorithmic-trading",
         "black-scholes",
@@ -174,12 +117,32 @@
         "quantitative-finance"
       ],
       "created_at": "2026-12-09T22:03:13Z",
-      "updated_at": "2026-12-12T09:13:31Z",
+      "updated_at": "2026-12-13T07:15:26Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "!Formulas\n!Functions\n!MCP\n!Tests\n!Deps\n---\n⚡ What is this?\nThe core math behind quant trading bots, in one repo. 10 levels, 50 formulas. For every formula you get:\n- 🧠 What it means, in one plain sentence\n- 💰 Where it makes money, with the arithmetic worked step by step\n- 🎯 How interviews test it"
+    },
+    {
+      "id": 1488556006,
+      "full_name": "QwenLM/Qwen-SVG",
+      "name": "Qwen-SVG",
+      "owner": {
+        "login": "QwenLM",
+        "avatar_url": "https://avatars.githubusercontent.com/u/141221163?v=4"
+      },
+      "html_url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": null,
+      "language": null,
+      "stargazers_count": 2985,
+      "forks_count": 122,
+      "open_issues_count": 5,
+      "topics": [],
+      "created_at": "2026-12-08T14:10:15Z",
+      "updated_at": "2026-12-13T07:11:39Z",
+      "license": null,
+      "readme_snippet": "📖 Chinese &nbsp;|&nbsp;\n  🌐 English\n  🏠 Homepage &nbsp;|&nbsp;\n  📝 Blog &nbsp;|&nbsp;\n  📄 Paper\nOverview\nA central challenge in multimodal intelligence is semantic alignment across modalities. Language conveys explicit meaning through symbols, vision records changes in space and time as pixels,"
     },
     {
       "id": 1489850156,
@@ -192,9 +155,9 @@
       "html_url": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
       "language": "TypeScript",
-      "stargazers_count": 2755,
-      "forks_count": 308,
-      "open_issues_count": 49,
+      "stargazers_count": 2979,
+      "forks_count": 336,
+      "open_issues_count": 34,
       "topics": [
         "2d-animation",
         "agent-skills",
@@ -216,32 +179,48 @@
         "zero-sdk"
       ],
       "created_at": "2026-12-09T12:17:22Z",
-      "updated_at": "2026-12-12T09:14:07Z",
+      "updated_at": "2026-12-13T07:20:16Z",
       "license": {
         "spdx_id": "AGPL-3.0",
         "key": "agpl-3.0"
       },
-      "readme_snippet": "简体中文 ·\n  English ·\n  日本語 ·\n  한국어\n语核酱 Live2D Studio\n转头、眨眼、微笑，浏览器里的语核酱会跟着你动。她由一张设定图拆成 47 个图层。\n▶ 打开工作台　·　选择角色　·　快速开始　·　Discord\n点击加入 QQ 交流群 · 1137322972\n  \n  \n实机预览（桌面端 & 移动端）\n  \n  \n桌面端点左上角头像选角色，试试眨眼，再按 W 查看线框。手机端点底部的「表情」，可以边切换口型边看效果。\n高清截图 · 桌面端工作台　/　移动端工作台\n语核酱 · 城市全息闪卡\n  \n  ▶ 观看完整演示（12 秒 · MP4）\n桌宠模式 · 鼠"
+      "readme_snippet": "简体中文 ·\n  English ·\n  日本語 ·\n  한국어\n语核酱 Live2D Studio\n转头、眨眼、微笑，浏览器里的语核酱会跟着你动。她由一张设定图拆成 47 个图层。\n▶ 打开工作台　·　国内镜像 · EdgeOne　·　选择角色　·　AI 娘合集　·　快速开始　·　Discord\n最新源码 ZIP（仅语核酱）　·　国内下载　·　纯文本说明 · 角色素材须署名，禁止商用\n我们承诺，社区版将永久开源。 我们会持续维护和更新社区版，欢迎大家反馈问题、提出建议和贡献代码。\n我们计划另行推出面向专业制作的闭源商业引擎。社区版会继续独立发展，不会转为闭源收费产品。我们也会将商业引擎中适合"
     },
     {
-      "id": 1488556006,
-      "full_name": "QwenLM/Qwen-SVG",
-      "name": "Qwen-SVG",
+      "id": 1488390077,
+      "full_name": "anshpay/simbox",
+      "name": "simbox",
       "owner": {
-        "login": "QwenLM",
-        "avatar_url": "https://avatars.githubusercontent.com/u/141221163?v=4"
+        "login": "anshpay",
+        "avatar_url": "https://avatars.githubusercontent.com/u/180309482?v=4"
       },
-      "html_url": "https://github.com/QwenLM/Qwen-SVG",
-      "description": null,
-      "language": null,
-      "stargazers_count": 2744,
-      "forks_count": 101,
+      "html_url": "https://github.com/anshpay/simbox",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "language": "Python",
+      "stargazers_count": 2954,
+      "forks_count": 284,
       "open_issues_count": 5,
-      "topics": [],
-      "created_at": "2026-12-08T14:10:15Z",
-      "updated_at": "2026-12-12T09:08:19Z",
-      "license": null,
-      "readme_snippet": "📖 Chinese &nbsp;|&nbsp;\n  🌐 English\n  🏠 Homepage &nbsp;|&nbsp;\n  📝 Blog &nbsp;|&nbsp;\n  📄 Paper\nOverview\nA central challenge in multimodal intelligence is semantic alignment across modalities. Language conveys explicit meaning through symbols, vision records changes in space and time as pixels,"
+      "topics": [
+        "apple",
+        "devtools",
+        "ios-simulator",
+        "kvm",
+        "linux",
+        "macos",
+        "qemu",
+        "swift",
+        "swiftui",
+        "vulkan",
+        "x86sim",
+        "xcode"
+      ],
+      "created_at": "2026-12-08T11:49:20Z",
+      "updated_at": "2026-12-13T07:16:50Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "simbox\nThe all-in-one Linux orchestrator & performance layer for Apple’s ecosystem.\nBuilt on top of x86sim, reims-vgpu, and xtool — unifying unmodified ARM64 iOS, iPadOS, watchOS, tvOS & visionOS 27.2 simulators (zero macOS VM), full Mac-free SwiftUI / XCTest / React Native / Flutter builds, and ins"
     },
     {
       "id": 1486665636,
@@ -254,17 +233,43 @@
       "html_url": "https://github.com/sai2fast/zword",
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "language": "Rust",
-      "stargazers_count": 2570,
-      "forks_count": 317,
-      "open_issues_count": 28,
+      "stargazers_count": 2711,
+      "forks_count": 340,
+      "open_issues_count": 12,
       "topics": [],
       "created_at": "2026-12-07T06:58:03Z",
-      "updated_at": "2026-12-12T09:13:04Z",
+      "updated_at": "2026-12-13T07:02:27Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
       },
-      "readme_snippet": "The reverse engineering engine built for AI agents.\n  Decompile whole binaries in seconds. Every answer is backed by the original bytes.\n  \n  \n  \n  \n  Quick start ·\n  Agents ·\n  Terminal ·\n  Formats ·\n  Benchmarks ·\n  Docs\n---\nZword reads executables, libraries, firmware and app packages. It finds t"
+      "readme_snippet": "The reverse engineering engine built for AI agents.\n  Decompile whole binaries in seconds. Every answer is backed by the original bytes.\n  \n  \n  \n  \n  Quick start ·\n  Desktop preview ·\n  Agents ·\n  Terminal ·\n  Formats ·\n  Benchmarks ·\n  Docs\n---\nZword reads executables, libraries, firmware and app "
+    },
+    {
+      "id": 1491482026,
+      "full_name": "RitOnchain/awesome-free-ai-apis",
+      "name": "awesome-free-ai-apis",
+      "owner": {
+        "login": "RitOnchain",
+        "avatar_url": "https://avatars.githubusercontent.com/u/184302462?v=4"
+      },
+      "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "language": "Python",
+      "stargazers_count": 2598,
+      "forks_count": 310,
+      "open_issues_count": 9,
+      "topics": [
+        "awesome-list",
+        "free-llm-api"
+      ],
+      "created_at": "2026-12-10T15:21:20Z",
+      "updated_at": "2026-12-13T07:22:22Z",
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "key": "other"
+      },
+      "readme_snippet": "🔑 Providers &nbsp;·&nbsp;\n🧠 Models &nbsp;·&nbsp;\n🤖 Claude Code &nbsp;·&nbsp;\n🚀 Quickstart &nbsp;·&nbsp;\n🔁 Failover &nbsp;·&nbsp;\n💻 Local &nbsp;·&nbsp;\n🪦 Graveyard\n⭐ If this saves you money, star the repo so others can find it, and follow @RitOnchain for new free AI APIs almost every day.\n---\n"
     }
   ]
 }
