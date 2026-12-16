@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T08:24:17.151Z",
+  "updated_at": "2026-12-16T23:51:01.443Z",
   "query_date_range": "2026-12-09 ~ 2026-12-16",
-  "total_found": 2279349,
+  "total_found": 2535037,
   "count": 9,
   "repos": [
     {
@@ -15,25 +15,31 @@
       "html_url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stargazers_count": 11248,
-      "forks_count": 2001,
-      "open_issues_count": 771,
+      "stargazers_count": 18147,
+      "forks_count": 3262,
+      "open_issues_count": 1297,
       "topics": [
         "ai-agent",
         "claude",
         "computer-use",
+        "desktop-agent",
         "gemini",
+        "linux",
         "llm",
         "macos",
         "mcp",
         "open-source",
         "openai",
+        "screen-agent",
+        "skydive-alternative",
         "swift",
         "swiftui",
-        "voice-assistant"
+        "voice-assistant",
+        "voice-control",
+        "windows"
       ],
       "created_at": "2026-12-15T00:03:35Z",
-      "updated_at": "2026-12-16T08:23:42Z",
+      "updated_at": "2026-12-16T23:50:25Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -51,9 +57,9 @@
       "html_url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stargazers_count": 7055,
-      "forks_count": 730,
-      "open_issues_count": 68,
+      "stargazers_count": 7162,
+      "forks_count": 741,
+      "open_issues_count": 69,
       "topics": [
         "abliterated",
         "cli",
@@ -70,7 +76,7 @@
         "uncensored-ai"
       ],
       "created_at": "2026-12-10T16:25:28Z",
-      "updated_at": "2026-12-16T08:20:46Z",
+      "updated_at": "2026-12-16T23:45:41Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -88,15 +94,15 @@
       "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "language": "Python",
-      "stargazers_count": 3013,
-      "forks_count": 359,
-      "open_issues_count": 13,
+      "stargazers_count": 3041,
+      "forks_count": 364,
+      "open_issues_count": 14,
       "topics": [
         "awesome-list",
         "free-llm-api"
       ],
       "created_at": "2026-12-10T15:21:20Z",
-      "updated_at": "2026-12-16T07:51:17Z",
+      "updated_at": "2026-12-16T23:05:18Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
@@ -114,9 +120,9 @@
       "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "language": "Python",
-      "stargazers_count": 2795,
-      "forks_count": 228,
-      "open_issues_count": 37,
+      "stargazers_count": 2935,
+      "forks_count": 243,
+      "open_issues_count": 41,
       "topics": [
         "llama-cpp",
         "local-ai",
@@ -129,112 +135,12 @@
         "vllm"
       ],
       "created_at": "2026-12-11T04:21:45Z",
-      "updated_at": "2026-12-16T08:20:04Z",
+      "updated_at": "2026-12-16T23:45:17Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
       },
       "readme_snippet": "ACE Music V1 Flash\nLoop Is All You Need for SOTA Music Generation\n    \n    \n    \n    \n    \n    \nEnglish · 简体中文 · 日本語 · 한국어\nACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest sc"
-    },
-    {
-      "id": 1493371032,
-      "full_name": "anomalyco/blood",
-      "name": "blood",
-      "owner": {
-        "login": "anomalyco",
-        "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
-      },
-      "html_url": "https://github.com/anomalyco/blood",
-      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "language": null,
-      "stargazers_count": 2142,
-      "forks_count": 28,
-      "open_issues_count": 13,
-      "topics": [
-        "algebraic-effects",
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types",
-        "systems-programming"
-      ],
-      "created_at": "2026-12-12T01:26:58Z",
-      "updated_at": "2026-12-16T08:19:17Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "Blood\nA safe systems programming language with zero unsafe, typed effects, ownership & value semantics, and a self-hosting compiler.\n> The full Blood compiler and standard library source drops next week.\n> ★ Star or Watch → Releases to get notified when the compiler lands.\n>\n> Website, docs & benchm"
-    },
-    {
-      "id": 1492916537,
-      "full_name": "petergpt/cpp-3d-styles",
-      "name": "cpp-3d-styles",
-      "owner": {
-        "login": "petergpt",
-        "avatar_url": "https://avatars.githubusercontent.com/u/130558610?v=4"
-      },
-      "html_url": "https://github.com/petergpt/cpp-3d-styles",
-      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "language": "C++",
-      "stargazers_count": 2027,
-      "forks_count": 258,
-      "open_issues_count": 2,
-      "topics": [],
-      "created_at": "2026-12-11T16:31:45Z",
-      "updated_at": "2026-12-16T08:05:11Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "C++ 3D Styles\nBrowse all 630 styles on ChatGPT Sites · Explore 15 longer films · Watch the 20-second demo\nCoding agents are surprisingly good at making 3D films with C++. They can model a scene, light it, animate it and render every frame. Because the scene is code, you can change the timing of one "
-    },
-    {
-      "id": 1491626650,
-      "full_name": "anomalyco/tear",
-      "name": "tear",
-      "owner": {
-        "login": "anomalyco",
-        "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
-      },
-      "html_url": "https://github.com/anomalyco/tear",
-      "description": "Deterministic simulation and model-based testing. Verify your code.",
-      "language": "TypeScript",
-      "stargazers_count": 1921,
-      "forks_count": 55,
-      "open_issues_count": 40,
-      "topics": [],
-      "created_at": "2026-12-10T17:27:35Z",
-      "updated_at": "2026-12-16T07:47:32Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "Tear\nPaste this into your agent:\ntear is a toolkit for finding concurrency, state, and protocol bugs in real software—combining deterministic tests that drive real apps (one process, a whole system of apps, a browser component, or an app on a phone or simulator) with native multi-language property-b"
-    },
-    {
-      "id": 1493178280,
-      "full_name": "lostfnm/hotd0g",
-      "name": "hotd0g",
-      "owner": {
-        "login": "lostfnm",
-        "avatar_url": "https://avatars.githubusercontent.com/u/109203870?v=4"
-      },
-      "html_url": "https://github.com/lostfnm/hotd0g",
-      "description": null,
-      "language": "Objective-C",
-      "stargazers_count": 1453,
-      "forks_count": 306,
-      "open_issues_count": 1,
-      "topics": [],
-      "created_at": "2026-12-11T20:58:48Z",
-      "updated_at": "2026-12-16T08:21:11Z",
-      "license": {
-        "spdx_id": "GPL-3.0",
-        "key": "gpl-3.0"
-      },
-      "readme_snippet": "hotd0g\nTLDR\nHotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)\nHotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):\n- /private/"
     },
     {
       "id": 1496974666,
@@ -247,9 +153,9 @@
       "html_url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stargazers_count": 1408,
-      "forks_count": 257,
-      "open_issues_count": 43,
+      "stargazers_count": 2841,
+      "forks_count": 403,
+      "open_issues_count": 76,
       "topics": [
         "ai-agent",
         "chatgpt",
@@ -273,12 +179,112 @@
         "windows"
       ],
       "created_at": "2026-12-14T22:23:08Z",
-      "updated_at": "2026-12-16T08:23:20Z",
+      "updated_at": "2026-12-16T23:50:34Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "The best open-source alternative to OpenAI Skydive\nOpensky is a free AI desktop agent for macOS, Windows and Linux. Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Use ChatGPT through Codex, stream your screen with Gemini Live or run of"
+    },
+    {
+      "id": 1493371032,
+      "full_name": "anomalyco/blood",
+      "name": "blood",
+      "owner": {
+        "login": "anomalyco",
+        "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
+      },
+      "html_url": "https://github.com/anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": null,
+      "stargazers_count": 2263,
+      "forks_count": 31,
+      "open_issues_count": 16,
+      "topics": [
+        "algebraic-effects",
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "created_at": "2026-12-12T01:26:58Z",
+      "updated_at": "2026-12-16T23:45:26Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "Blood\nA safe systems programming language with zero unsafe, typed effects, ownership & value semantics, and a self-hosting compiler.\n> The full Blood compiler and standard library source drops next week.\n> ★ Star or Watch → Releases to get notified when the compiler lands.\n>\n> Website, docs & benchm"
+    },
+    {
+      "id": 1492916537,
+      "full_name": "petergpt/cpp-3d-styles",
+      "name": "cpp-3d-styles",
+      "owner": {
+        "login": "petergpt",
+        "avatar_url": "https://avatars.githubusercontent.com/u/130558610?v=4"
+      },
+      "html_url": "https://github.com/petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "language": "C++",
+      "stargazers_count": 2099,
+      "forks_count": 270,
+      "open_issues_count": 2,
+      "topics": [],
+      "created_at": "2026-12-11T16:31:45Z",
+      "updated_at": "2026-12-16T22:47:33Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "C++ 3D Styles\nBrowse all 630 styles on ChatGPT Sites · Explore 15 longer films · Watch the 20-second demo\nCoding agents are surprisingly good at making 3D films with C++. They can model a scene, light it, animate it and render every frame. Because the scene is code, you can change the timing of one "
+    },
+    {
+      "id": 1493178280,
+      "full_name": "lostfnm/hotd0g",
+      "name": "hotd0g",
+      "owner": {
+        "login": "lostfnm",
+        "avatar_url": "https://avatars.githubusercontent.com/u/109203870?v=4"
+      },
+      "html_url": "https://github.com/lostfnm/hotd0g",
+      "description": null,
+      "language": "Objective-C",
+      "stargazers_count": 1976,
+      "forks_count": 369,
+      "open_issues_count": 1,
+      "topics": [],
+      "created_at": "2026-12-11T20:58:48Z",
+      "updated_at": "2026-12-16T23:46:21Z",
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "key": "gpl-3.0"
+      },
+      "readme_snippet": "hotd0g\nTLDR\nHotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)\nHotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):\n- /private/"
+    },
+    {
+      "id": 1491626650,
+      "full_name": "anomalyco/tear",
+      "name": "tear",
+      "owner": {
+        "login": "anomalyco",
+        "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
+      },
+      "html_url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "language": "TypeScript",
+      "stargazers_count": 1961,
+      "forks_count": 58,
+      "open_issues_count": 42,
+      "topics": [],
+      "created_at": "2026-12-10T17:27:35Z",
+      "updated_at": "2026-12-16T22:41:49Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "Tear\nPaste this into your agent:\ntear is a toolkit for finding concurrency, state, and protocol bugs in real software—combining deterministic tests that drive real apps (one process, a whole system of apps, a browser component, or an app on a phone or simulator) with native multi-language property-b"
     }
   ]
 }
