@@ -1,35 +1,44 @@
 {
-  "updated_at": "2026-12-15T13:45:28.266Z",
-  "query_date_range": "2026-12-08 ~ 2026-12-15",
-  "total_found": 2381349,
+  "updated_at": "2026-12-16T08:24:17.151Z",
+  "query_date_range": "2026-12-09 ~ 2026-12-16",
+  "total_found": 2279349,
   "count": 9,
   "repos": [
     {
-      "id": 1489890511,
-      "full_name": "tiann/iDroid",
-      "name": "iDroid",
+      "id": 1497050842,
+      "full_name": "walidboulanouar/freefall",
+      "name": "freefall",
       "owner": {
-        "login": "tiann",
-        "avatar_url": "https://avatars.githubusercontent.com/u/4233744?v=4"
+        "login": "walidboulanouar",
+        "avatar_url": "https://avatars.githubusercontent.com/u/72222865?v=4"
       },
-      "html_url": "https://github.com/tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
-      "language": "C++",
-      "stargazers_count": 13648,
-      "forks_count": 1500,
-      "open_issues_count": 404,
+      "html_url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "stargazers_count": 11248,
+      "forks_count": 2001,
+      "open_issues_count": 771,
       "topics": [
-        "android",
-        "ios",
-        "virtual-machine"
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "swift",
+        "swiftui",
+        "voice-assistant"
       ],
-      "created_at": "2026-12-09T12:52:57Z",
-      "updated_at": "2026-12-15T13:39:53Z",
+      "created_at": "2026-12-15T00:03:35Z",
+      "updated_at": "2026-12-16T08:23:42Z",
       "license": {
-        "spdx_id": "GPL-3.0",
-        "key": "gpl-3.0"
+        "spdx_id": "MIT",
+        "key": "mit"
       },
-      "readme_snippet": "iDroid\n  Run unmodified iOS natively on Android, inside an ordinary app.\n  No flashing. No root. No CPU emulation.\n  Website ·\n  Download APK ·\n  Demo Video ·\n  Known Issues ·\n  Discussions\n---\niDroid runs an unmodified iOS system on Android — up to the Home Screen and apps — natively\non your phone'"
+      "readme_snippet": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.\n  \nFreefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are stil"
     },
     {
       "id": 1491559010,
@@ -42,8 +51,8 @@
       "html_url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stargazers_count": 6880,
-      "forks_count": 709,
+      "stargazers_count": 7055,
+      "forks_count": 730,
       "open_issues_count": 68,
       "topics": [
         "abliterated",
@@ -61,84 +70,12 @@
         "uncensored-ai"
       ],
       "created_at": "2026-12-10T16:25:28Z",
-      "updated_at": "2026-12-15T13:43:13Z",
+      "updated_at": "2026-12-16T08:20:46Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "Your own uncensored AI on your computer or your phone. Free, offline and private: no account, no limits, no refusals.\n  One command checks your device, picks the best of hundreds of ranked models (uncensored builds next to the makers' originals), installs and tunes it. On a phone you get the exact f"
-    },
-    {
-      "id": 1490501084,
-      "full_name": "51bodila/quant-trading-math",
-      "name": "quant-trading-math",
-      "owner": {
-        "login": "51bodila",
-        "avatar_url": "https://avatars.githubusercontent.com/u/360441996?v=4"
-      },
-      "html_url": "https://github.com/51bodila/quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "language": "Python",
-      "stargazers_count": 3949,
-      "forks_count": 871,
-      "open_issues_count": 8,
-      "topics": [
-        "algorithmic-trading",
-        "black-scholes",
-        "python",
-        "quant",
-        "quant-interview",
-        "quantitative-finance"
-      ],
-      "created_at": "2026-12-09T22:03:13Z",
-      "updated_at": "2026-12-15T13:42:04Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "!Formulas\n!Functions\n!MCP\n!Tests\n!Deps\n---\n⚡ What is this?\nThe core math behind quant trading bots, in one repo. 10 levels, 50 formulas. For every formula you get:\n- 🧠 What it means, in one plain sentence\n- 💰 Where it makes money, with the arithmetic worked step by step\n- 🎯 How interviews test it"
-    },
-    {
-      "id": 1489850156,
-      "full_name": "Misakago/langcore-live2d-studio",
-      "name": "langcore-live2d-studio",
-      "owner": {
-        "login": "Misakago",
-        "avatar_url": "https://avatars.githubusercontent.com/u/114428061?v=4"
-      },
-      "html_url": "https://github.com/Misakago/langcore-live2d-studio",
-      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-      "language": "TypeScript",
-      "stargazers_count": 3403,
-      "forks_count": 383,
-      "open_issues_count": 43,
-      "topics": [
-        "2d-animation",
-        "agent-skills",
-        "ai-agent",
-        "anime",
-        "arkit",
-        "avatar",
-        "cloudflare-workers",
-        "face-tracking",
-        "gemini",
-        "live2d",
-        "mediapipe",
-        "nano-banana-3",
-        "physics",
-        "react",
-        "typescript",
-        "vtuber",
-        "webgl2",
-        "zero-sdk"
-      ],
-      "created_at": "2026-12-09T12:17:22Z",
-      "updated_at": "2026-12-15T13:35:56Z",
-      "license": {
-        "spdx_id": "AGPL-3.0",
-        "key": "agpl-3.0"
-      },
-      "readme_snippet": "简体中文 ·\n  English ·\n  日本語 ·\n  한국어\nLangCore Live2D Studio\n一张设定图，47 个图层。打开摄像头，试试转头、眨眼和微笑，让语核酱跟着你动。\n打开语核酱公益站　·　国内站　·　快速开始　·　角色胶囊　·　创意工坊\nQQ 交流群 · 1137322972　·　Discord　·　B 站　·　X\n  \n  \n桌面端 GIF · 移动端 GIF\n语核酱源码 ZIP　·　国内下载　·　素材使用说明\nQQ · 1137322972　用 QQ 扫描右侧二维码，或点击图片加入交流群。\n语核酱的角色形象版权归语核科技所有。\nWebGL2　Physics3　Me"
     },
     {
       "id": 1491482026,
@@ -151,15 +88,15 @@
       "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "language": "Python",
-      "stargazers_count": 2914,
-      "forks_count": 351,
-      "open_issues_count": 12,
+      "stargazers_count": 3013,
+      "forks_count": 359,
+      "open_issues_count": 13,
       "topics": [
         "awesome-list",
         "free-llm-api"
       ],
       "created_at": "2026-12-10T15:21:20Z",
-      "updated_at": "2026-12-15T13:32:11Z",
+      "updated_at": "2026-12-16T07:51:17Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
@@ -177,9 +114,9 @@
       "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "language": "Python",
-      "stargazers_count": 2580,
-      "forks_count": 218,
-      "open_issues_count": 39,
+      "stargazers_count": 2795,
+      "forks_count": 228,
+      "open_issues_count": 37,
       "topics": [
         "llama-cpp",
         "local-ai",
@@ -192,48 +129,12 @@
         "vllm"
       ],
       "created_at": "2026-12-11T04:21:45Z",
-      "updated_at": "2026-12-15T13:38:30Z",
+      "updated_at": "2026-12-16T08:20:04Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
       },
       "readme_snippet": "ACE Music V1 Flash\nLoop Is All You Need for SOTA Music Generation\n    \n    \n    \n    \n    \n    \nEnglish · 简体中文 · 日本語 · 한국어\nACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest sc"
-    },
-    {
-      "id": 1497050842,
-      "full_name": "walidboulanouar/freefall",
-      "name": "freefall",
-      "owner": {
-        "login": "walidboulanouar",
-        "avatar_url": "https://avatars.githubusercontent.com/u/72222865?v=4"
-      },
-      "html_url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "language": "Python",
-      "stargazers_count": 2501,
-      "forks_count": 435,
-      "open_issues_count": 85,
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "gemini",
-        "llm",
-        "macos",
-        "mcp",
-        "open-source",
-        "openai",
-        "swift",
-        "swiftui",
-        "voice-assistant"
-      ],
-      "created_at": "2026-12-15T00:03:35Z",
-      "updated_at": "2026-12-15T13:44:58Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.\n  \nFreefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are stil"
     },
     {
       "id": 1493371032,
@@ -246,9 +147,9 @@
       "html_url": "https://github.com/anomalyco/blood",
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "language": null,
-      "stargazers_count": 1985,
-      "forks_count": 25,
-      "open_issues_count": 10,
+      "stargazers_count": 2142,
+      "forks_count": 28,
+      "open_issues_count": 13,
       "topics": [
         "algebraic-effects",
         "blood",
@@ -259,7 +160,7 @@
         "systems-programming"
       ],
       "created_at": "2026-12-12T01:26:58Z",
-      "updated_at": "2026-12-15T13:44:43Z",
+      "updated_at": "2026-12-16T08:19:17Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -277,17 +178,107 @@
       "html_url": "https://github.com/petergpt/cpp-3d-styles",
       "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
       "language": "C++",
-      "stargazers_count": 1877,
-      "forks_count": 232,
+      "stargazers_count": 2027,
+      "forks_count": 258,
       "open_issues_count": 2,
       "topics": [],
       "created_at": "2026-12-11T16:31:45Z",
-      "updated_at": "2026-12-15T13:42:23Z",
+      "updated_at": "2026-12-16T08:05:11Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "C++ 3D Styles\nBrowse all 630 styles on ChatGPT Sites · Explore 15 longer films · Watch the 20-second demo\nCoding agents are surprisingly good at making 3D films with C++. They can model a scene, light it, animate it and render every frame. Because the scene is code, you can change the timing of one "
+    },
+    {
+      "id": 1491626650,
+      "full_name": "anomalyco/tear",
+      "name": "tear",
+      "owner": {
+        "login": "anomalyco",
+        "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
+      },
+      "html_url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "language": "TypeScript",
+      "stargazers_count": 1921,
+      "forks_count": 55,
+      "open_issues_count": 40,
+      "topics": [],
+      "created_at": "2026-12-10T17:27:35Z",
+      "updated_at": "2026-12-16T07:47:32Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "Tear\nPaste this into your agent:\ntear is a toolkit for finding concurrency, state, and protocol bugs in real software—combining deterministic tests that drive real apps (one process, a whole system of apps, a browser component, or an app on a phone or simulator) with native multi-language property-b"
+    },
+    {
+      "id": 1493178280,
+      "full_name": "lostfnm/hotd0g",
+      "name": "hotd0g",
+      "owner": {
+        "login": "lostfnm",
+        "avatar_url": "https://avatars.githubusercontent.com/u/109203870?v=4"
+      },
+      "html_url": "https://github.com/lostfnm/hotd0g",
+      "description": null,
+      "language": "Objective-C",
+      "stargazers_count": 1453,
+      "forks_count": 306,
+      "open_issues_count": 1,
+      "topics": [],
+      "created_at": "2026-12-11T20:58:48Z",
+      "updated_at": "2026-12-16T08:21:11Z",
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "key": "gpl-3.0"
+      },
+      "readme_snippet": "hotd0g\nTLDR\nHotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)\nHotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):\n- /private/"
+    },
+    {
+      "id": 1496974666,
+      "full_name": "saadkamal/opensky",
+      "name": "opensky",
+      "owner": {
+        "login": "saadkamal",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4406511?v=4"
+      },
+      "html_url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "stargazers_count": 1408,
+      "forks_count": 257,
+      "open_issues_count": 43,
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "created_at": "2026-12-14T22:23:08Z",
+      "updated_at": "2026-12-16T08:23:20Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "The best open-source alternative to OpenAI Skydive\nOpensky is a free AI desktop agent for macOS, Windows and Linux. Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Use ChatGPT through Codex, stream your screen with Gemini Live or run of"
     }
   ]
 }
