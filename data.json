@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T21:53:19.488Z",
-  "query_date_range": "2026-12-10 ~ 2026-12-17",
-  "total_found": 2505753,
+  "updated_at": "2026-12-18T21:42:10.003Z",
+  "query_date_range": "2026-12-11 ~ 2026-12-18",
+  "total_found": 2492834,
   "count": 9,
   "repos": [
     {
@@ -15,9 +15,9 @@
       "html_url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stargazers_count": 25372,
-      "forks_count": 4504,
-      "open_issues_count": 1610,
+      "stargazers_count": 30283,
+      "forks_count": 5268,
+      "open_issues_count": 1868,
       "topics": [
         "ai-agent",
         "claude",
@@ -39,12 +39,35 @@
         "windows"
       ],
       "created_at": "2026-12-15T00:03:35Z",
-      "updated_at": "2026-12-17T21:52:31Z",
+      "updated_at": "2026-12-18T21:41:22Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.\n  \nFreefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen "
+    },
+    {
+      "id": 1500835946,
+      "full_name": "anthropics/rattle",
+      "name": "rattle",
+      "owner": {
+        "login": "anthropics",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4"
+      },
+      "html_url": "https://github.com/anthropics/rattle",
+      "description": null,
+      "language": "Rust",
+      "stargazers_count": 6119,
+      "forks_count": 270,
+      "open_issues_count": 40,
+      "topics": [],
+      "created_at": "2026-12-17T15:10:54Z",
+      "updated_at": "2026-12-18T21:41:44Z",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "key": "apache-2.0"
+      },
+      "readme_snippet": "Rattle\nResearch preview. Not maintained and not accepting contributions.\n> [!WARNING]\n> Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code.\nRattle is a Rust-like, dependently-typed language with the following goals:\n- Correctness: R"
     },
     {
       "id": 1496974666,
@@ -57,9 +80,9 @@
       "html_url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stargazers_count": 4689,
-      "forks_count": 663,
-      "open_issues_count": 144,
+      "stargazers_count": 5622,
+      "forks_count": 797,
+      "open_issues_count": 241,
       "topics": [
         "ai-agent",
         "chatgpt",
@@ -83,122 +106,12 @@
         "windows"
       ],
       "created_at": "2026-12-14T22:23:08Z",
-      "updated_at": "2026-12-17T21:50:42Z",
+      "updated_at": "2026-12-18T21:41:35Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "The best open-source alternative to OpenAI Skydive\nOpensky is a free AI desktop agent for macOS, Windows and Linux. Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Sign in with ChatGPT, use your own API key, or keep everything on your c"
-    },
-    {
-      "id": 1492178819,
-      "full_name": "ACE-Music/ACE-Music-V1-Flash",
-      "name": "ACE-Music-V1-Flash",
-      "owner": {
-        "login": "ACE-Music",
-        "avatar_url": "https://avatars.githubusercontent.com/u/209436471?v=4"
-      },
-      "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "language": "Python",
-      "stargazers_count": 3741,
-      "forks_count": 268,
-      "open_issues_count": 53,
-      "topics": [
-        "llama-cpp",
-        "local-ai",
-        "looped-transformer",
-        "mlx",
-        "music-generation",
-        "song-generation",
-        "text-to-audio",
-        "text-to-music",
-        "vllm"
-      ],
-      "created_at": "2026-12-11T04:21:45Z",
-      "updated_at": "2026-12-17T21:38:51Z",
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "key": "apache-2.0"
-      },
-      "readme_snippet": "ACE Music V1 Flash\nLoop Is All You Need for SOTA Music Generation\n    \n    \n    \n    \n    \n    \nEnglish · 简体中文 · 日本語 · 한국어\nACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest sc"
-    },
-    {
-      "id": 1493371032,
-      "full_name": "anomalyco/blood",
-      "name": "blood",
-      "owner": {
-        "login": "anomalyco",
-        "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
-      },
-      "html_url": "https://github.com/anomalyco/blood",
-      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "language": null,
-      "stargazers_count": 2373,
-      "forks_count": 31,
-      "open_issues_count": 16,
-      "topics": [
-        "algebraic-effects",
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types",
-        "systems-programming"
-      ],
-      "created_at": "2026-12-12T01:26:58Z",
-      "updated_at": "2026-12-17T21:45:23Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "Blood\nA safe systems programming language with zero unsafe, typed effects, ownership & value semantics, and a self-hosting compiler.\n> The full Blood compiler and standard library source drops next week.\n> ★ Star or Watch → Releases to get notified when the compiler lands.\n>\n> Website, docs & benchm"
-    },
-    {
-      "id": 1493178280,
-      "full_name": "lostfnm/hotd0g",
-      "name": "hotd0g",
-      "owner": {
-        "login": "lostfnm",
-        "avatar_url": "https://avatars.githubusercontent.com/u/109203870?v=4"
-      },
-      "html_url": "https://github.com/lostfnm/hotd0g",
-      "description": null,
-      "language": "Objective-C",
-      "stargazers_count": 2300,
-      "forks_count": 423,
-      "open_issues_count": 1,
-      "topics": [],
-      "created_at": "2026-12-11T20:58:48Z",
-      "updated_at": "2026-12-17T21:45:51Z",
-      "license": {
-        "spdx_id": "GPL-3.0",
-        "key": "gpl-3.0"
-      },
-      "readme_snippet": "hotd0g\nTLDR\nHotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)\nHotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):\n- /private/"
-    },
-    {
-      "id": 1492916537,
-      "full_name": "petergpt/cpp-3d-styles",
-      "name": "cpp-3d-styles",
-      "owner": {
-        "login": "petergpt",
-        "avatar_url": "https://avatars.githubusercontent.com/u/130558610?v=4"
-      },
-      "html_url": "https://github.com/petergpt/cpp-3d-styles",
-      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "language": "C++",
-      "stargazers_count": 2194,
-      "forks_count": 285,
-      "open_issues_count": 4,
-      "topics": [],
-      "created_at": "2026-12-11T16:31:45Z",
-      "updated_at": "2026-12-17T21:20:59Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "C++ 3D Styles\nBrowse all 630 styles on ChatGPT Sites · Explore 15 longer films · Watch the 20-second demo\nCoding agents are surprisingly good at making 3D films with C++. They can model a scene, light it, animate it and render every frame. Because the scene is code, you can change the timing of one "
     },
     {
       "id": 1497571407,
@@ -211,9 +124,9 @@
       "html_url": "https://github.com/lymvista/DeskDive",
       "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "language": "Rust",
-      "stargazers_count": 2179,
-      "forks_count": 243,
-      "open_issues_count": 49,
+      "stargazers_count": 3203,
+      "forks_count": 357,
+      "open_issues_count": 73,
       "topics": [
         "codex",
         "computer-use",
@@ -235,12 +148,43 @@
         "windows"
       ],
       "created_at": "2026-12-15T09:45:49Z",
-      "updated_at": "2026-12-17T21:50:39Z",
+      "updated_at": "2026-12-18T21:37:41Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
       },
       "readme_snippet": "DeskDive\n~17 MB native Rust open-source alternative to OpenAI Skydive. Millisecond local clicks with any model.\n  English |\n  简体中文 |\n  日本語 |\n  한국어 |\n  Español |\n  Português\n  Download ·\n  Quick start ·\n  Models &amp; Cost ·\n  MCP ·\n  Safety ·\n  Benchmarks ·\n  FAQ\n  Discussions ·\n  Contributing ·\n  G"
+    },
+    {
+      "id": 1493371032,
+      "full_name": "anomalyco/blood",
+      "name": "blood",
+      "owner": {
+        "login": "anomalyco",
+        "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
+      },
+      "html_url": "https://github.com/anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": null,
+      "stargazers_count": 2473,
+      "forks_count": 33,
+      "open_issues_count": 17,
+      "topics": [
+        "algebraic-effects",
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "created_at": "2026-12-12T01:26:58Z",
+      "updated_at": "2026-12-18T21:33:51Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "Blood\nA safe systems programming language with zero unsafe, typed effects, ownership & value semantics, and a self-hosting compiler.\n> The full Blood compiler and standard library source drops next week.\n> ★ Star or Watch → Releases to get notified when the compiler lands.\n>\n> Website, docs & benchm"
     },
     {
       "id": 1498030094,
@@ -253,12 +197,12 @@
       "html_url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
-      "stargazers_count": 1548,
-      "forks_count": 213,
-      "open_issues_count": 5,
+      "stargazers_count": 2119,
+      "forks_count": 303,
+      "open_issues_count": 6,
       "topics": [],
       "created_at": "2026-12-15T16:09:30Z",
-      "updated_at": "2026-12-17T21:50:26Z",
+      "updated_at": "2026-12-18T21:35:26Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -276,17 +220,84 @@
       "html_url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "language": "JavaScript",
-      "stargazers_count": 1464,
-      "forks_count": 179,
-      "open_issues_count": 13,
+      "stargazers_count": 2018,
+      "forks_count": 252,
+      "open_issues_count": 19,
       "topics": [],
       "created_at": "2026-12-16T14:01:50Z",
-      "updated_at": "2026-12-17T21:52:35Z",
+      "updated_at": "2026-12-18T21:29:38Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "Siri 大模型\n  \n  \n  \n  \n  \n  \n简体中文 · English\n> 作者：baby。当前由 SirilLM/siri-llm 仓库维护。\nSurge、Loon、Quantumult X、Stash、Shadowrocket 通用：把 Siri 的通用问答和画图改成用你自己的大模型，不需要服务器。\n写作工具的「撰写」和视觉智能也一并接管，每一项都能单独开关，关掉的原样交给千问。\n支持 Grok、Claude、GPT、Gemini、DeepSeek，以及 OpenAI 兼容和 Claude 格式的中转，还能添加自己的服务商。\nGrok、ChatGPT、Gemini、Claude"
+    },
+    {
+      "id": 1500399727,
+      "full_name": "jonathanmuller/NoModem",
+      "name": "NoModem",
+      "owner": {
+        "login": "jonathanmuller",
+        "avatar_url": "https://avatars.githubusercontent.com/u/2054002?v=4"
+      },
+      "html_url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "stargazers_count": 1988,
+      "forks_count": 168,
+      "open_issues_count": 2,
+      "topics": [],
+      "created_at": "2026-12-17T08:51:46Z",
+      "updated_at": "2026-12-18T21:41:01Z",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "key": "agpl-3.0"
+      },
+      "readme_snippet": "NoModem: LTE on a $5 ESP32-S3\nNo modem chip. No SIM card. A real mobile network and real data.\n!chip\n!framework\n!10 MHz\n!20 MHz\n!licence\n&nbsp;&nbsp;&nbsp;\nAny ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board, built around an\nESP32-S3-WROOM-1U;its extra parts only h"
+    },
+    {
+      "id": 1496612577,
+      "full_name": "nexu-io/opentv",
+      "name": "opentv",
+      "owner": {
+        "login": "nexu-io",
+        "avatar_url": "https://avatars.githubusercontent.com/u/263625318?v=4"
+      },
+      "html_url": "https://github.com/nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "language": "TypeScript",
+      "stargazers_count": 1447,
+      "forks_count": 300,
+      "open_issues_count": 33,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dramabox",
+        "dsh",
+        "dsh-plugin",
+        "ffmpeg",
+        "higgsfield-alternative",
+        "libtv-alternative",
+        "local-first",
+        "mcp",
+        "minimax",
+        "motion-comic",
+        "reelshort",
+        "short-drama",
+        "video-generation"
+      ],
+      "created_at": "2026-12-14T16:35:31Z",
+      "updated_at": "2026-12-18T21:20:52Z",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "key": "apache-2.0"
+      },
+      "readme_snippet": "🎬 Open-Source Alternative to Higgsfield &amp; LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits &amp; $100K Dramas\n  \n  \n  \n  \n  \n  \n  \n  \n  \nWorkspace · Quick Start · Agents · Showcase · Why OpenTV · Platforms &amp; Roadmap · Setup &amp; MCP · Community\nEnglish · 简体中文 · 日本語 · 한국어\n📺 Int"
     }
   ]
 }
