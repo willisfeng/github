@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T21:42:10.003Z",
-  "query_date_range": "2026-12-11 ~ 2026-12-18",
-  "total_found": 2492834,
+  "updated_at": "2026-12-19T20:58:59.874Z",
+  "query_date_range": "2026-12-12 ~ 2026-12-19",
+  "total_found": 2478233,
   "count": 9,
   "repos": [
     {
@@ -15,9 +15,9 @@
       "html_url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stargazers_count": 30283,
-      "forks_count": 5268,
-      "open_issues_count": 1868,
+      "stargazers_count": 33541,
+      "forks_count": 5732,
+      "open_issues_count": 2035,
       "topics": [
         "ai-agent",
         "claude",
@@ -39,7 +39,7 @@
         "windows"
       ],
       "created_at": "2026-12-15T00:03:35Z",
-      "updated_at": "2026-12-18T21:41:22Z",
+      "updated_at": "2026-12-19T20:57:48Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -57,12 +57,12 @@
       "html_url": "https://github.com/anthropics/rattle",
       "description": null,
       "language": "Rust",
-      "stargazers_count": 6119,
-      "forks_count": 270,
-      "open_issues_count": 40,
+      "stargazers_count": 20060,
+      "forks_count": 1368,
+      "open_issues_count": 246,
       "topics": [],
       "created_at": "2026-12-17T15:10:54Z",
-      "updated_at": "2026-12-18T21:41:44Z",
+      "updated_at": "2026-12-19T20:58:16Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
@@ -80,9 +80,9 @@
       "html_url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stargazers_count": 5622,
-      "forks_count": 797,
-      "open_issues_count": 241,
+      "stargazers_count": 6141,
+      "forks_count": 872,
+      "open_issues_count": 266,
       "topics": [
         "ai-agent",
         "chatgpt",
@@ -106,12 +106,58 @@
         "windows"
       ],
       "created_at": "2026-12-14T22:23:08Z",
-      "updated_at": "2026-12-18T21:41:35Z",
+      "updated_at": "2026-12-19T20:43:25Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "The best open-source alternative to OpenAI Skydive\nOpensky is a free AI desktop agent for macOS, Windows and Linux. Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Sign in with ChatGPT, use your own API key, or keep everything on your c"
+    },
+    {
+      "id": 1500399727,
+      "full_name": "jonathanmuller/NoModem",
+      "name": "NoModem",
+      "owner": {
+        "login": "jonathanmuller",
+        "avatar_url": "https://avatars.githubusercontent.com/u/2054002?v=4"
+      },
+      "html_url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "stargazers_count": 5050,
+      "forks_count": 528,
+      "open_issues_count": 18,
+      "topics": [],
+      "created_at": "2026-12-17T08:51:46Z",
+      "updated_at": "2026-12-19T20:58:20Z",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "key": "agpl-3.0"
+      },
+      "readme_snippet": "NoModem: LTE on a $5 ESP32-S3\nNo modem chip. No SIM card. A real mobile network and real data.\n!chip\n!framework\n!10 MHz\n!20 MHz\n!licence\n&nbsp;&nbsp;&nbsp;\nAny ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board, built around an\nESP32-S3-WROOM-1U;its extra parts only h"
+    },
+    {
+      "id": 1498030094,
+      "full_name": "azakhary/humanoit",
+      "name": "humanoit",
+      "owner": {
+        "login": "azakhary",
+        "avatar_url": "https://avatars.githubusercontent.com/u/2115888?v=4"
+      },
+      "html_url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
+      "stargazers_count": 4004,
+      "forks_count": 607,
+      "open_issues_count": 22,
+      "topics": [],
+      "created_at": "2026-12-15T16:09:30Z",
+      "updated_at": "2026-12-19T20:54:04Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "Humanoit\nShape, dress and animate 3D characters in your browser.\n![A character’s eyes follow the cursor in Humanoit’s eye motion editor][demo]\n▶ Watch the full demo (1:16)][demo] · [Open the editor\nRun locally · First character · Editor guide · Export · Contribute\n[demo]: https://video.twimg.com/amp"
     },
     {
       "id": 1497571407,
@@ -124,9 +170,9 @@
       "html_url": "https://github.com/lymvista/DeskDive",
       "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "language": "Rust",
-      "stargazers_count": 3203,
-      "forks_count": 357,
-      "open_issues_count": 73,
+      "stargazers_count": 3939,
+      "forks_count": 427,
+      "open_issues_count": 71,
       "topics": [
         "codex",
         "computer-use",
@@ -148,66 +194,12 @@
         "windows"
       ],
       "created_at": "2026-12-15T09:45:49Z",
-      "updated_at": "2026-12-18T21:37:41Z",
+      "updated_at": "2026-12-19T20:54:17Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
       },
-      "readme_snippet": "DeskDive\n~17 MB native Rust open-source alternative to OpenAI Skydive. Millisecond local clicks with any model.\n  English |\n  简体中文 |\n  日本語 |\n  한국어 |\n  Español |\n  Português\n  Download ·\n  Quick start ·\n  Models &amp; Cost ·\n  MCP ·\n  Safety ·\n  Benchmarks ·\n  FAQ\n  Discussions ·\n  Contributing ·\n  G"
-    },
-    {
-      "id": 1493371032,
-      "full_name": "anomalyco/blood",
-      "name": "blood",
-      "owner": {
-        "login": "anomalyco",
-        "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
-      },
-      "html_url": "https://github.com/anomalyco/blood",
-      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "language": null,
-      "stargazers_count": 2473,
-      "forks_count": 33,
-      "open_issues_count": 17,
-      "topics": [
-        "algebraic-effects",
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types",
-        "systems-programming"
-      ],
-      "created_at": "2026-12-12T01:26:58Z",
-      "updated_at": "2026-12-18T21:33:51Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "Blood\nA safe systems programming language with zero unsafe, typed effects, ownership & value semantics, and a self-hosting compiler.\n> The full Blood compiler and standard library source drops next week.\n> ★ Star or Watch → Releases to get notified when the compiler lands.\n>\n> Website, docs & benchm"
-    },
-    {
-      "id": 1498030094,
-      "full_name": "azakhary/humanoit",
-      "name": "humanoit",
-      "owner": {
-        "login": "azakhary",
-        "avatar_url": "https://avatars.githubusercontent.com/u/2115888?v=4"
-      },
-      "html_url": "https://github.com/azakhary/humanoit",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "language": "JavaScript",
-      "stargazers_count": 2119,
-      "forks_count": 303,
-      "open_issues_count": 6,
-      "topics": [],
-      "created_at": "2026-12-15T16:09:30Z",
-      "updated_at": "2026-12-18T21:35:26Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "Humanoit\nShape, dress and animate 3D characters in your browser.\n![A character’s eyes follow the cursor in Humanoit’s eye motion editor][demo]\n▶ Watch the full demo (1:16)][demo] · [Open the editor\nRun locally · First character · Editor guide · Export · Contribute\n[demo]: https://video.twimg.com/amp"
+      "readme_snippet": "DeskDive\nNative Rust open-source desktop control for Linux, macOS, and Windows.\nAny model. One ~14–18 MB binary. Instant physical takeover and local confirmation.\nUpgrading from v0.3? Read the v0.4.0 upgrade and architecture guide in Discussions.\n  English |\n  简体中文 |\n  日本語 |\n  한국어 |\n  Español |\n  Po"
     },
     {
       "id": 1499319429,
@@ -220,40 +212,17 @@
       "html_url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "language": "JavaScript",
-      "stargazers_count": 2018,
-      "forks_count": 252,
-      "open_issues_count": 19,
+      "stargazers_count": 2237,
+      "forks_count": 269,
+      "open_issues_count": 22,
       "topics": [],
       "created_at": "2026-12-16T14:01:50Z",
-      "updated_at": "2026-12-18T21:29:38Z",
+      "updated_at": "2026-12-19T20:22:59Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "Siri 大模型\n  \n  \n  \n  \n  \n  \n简体中文 · English\n> 作者：baby。当前由 SirilLM/siri-llm 仓库维护。\nSurge、Loon、Quantumult X、Stash、Shadowrocket 通用：把 Siri 的通用问答和画图改成用你自己的大模型，不需要服务器。\n写作工具的「撰写」和视觉智能也一并接管，每一项都能单独开关，关掉的原样交给千问。\n支持 Grok、Claude、GPT、Gemini、DeepSeek，以及 OpenAI 兼容和 Claude 格式的中转，还能添加自己的服务商。\nGrok、ChatGPT、Gemini、Claude"
-    },
-    {
-      "id": 1500399727,
-      "full_name": "jonathanmuller/NoModem",
-      "name": "NoModem",
-      "owner": {
-        "login": "jonathanmuller",
-        "avatar_url": "https://avatars.githubusercontent.com/u/2054002?v=4"
-      },
-      "html_url": "https://github.com/jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "language": "C",
-      "stargazers_count": 1988,
-      "forks_count": 168,
-      "open_issues_count": 2,
-      "topics": [],
-      "created_at": "2026-12-17T08:51:46Z",
-      "updated_at": "2026-12-18T21:41:01Z",
-      "license": {
-        "spdx_id": "AGPL-3.0",
-        "key": "agpl-3.0"
-      },
-      "readme_snippet": "NoModem: LTE on a $5 ESP32-S3\nNo modem chip. No SIM card. A real mobile network and real data.\n!chip\n!framework\n!10 MHz\n!20 MHz\n!licence\n&nbsp;&nbsp;&nbsp;\nAny ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board, built around an\nESP32-S3-WROOM-1U;its extra parts only h"
     },
     {
       "id": 1496612577,
@@ -266,9 +235,9 @@
       "html_url": "https://github.com/nexu-io/opentv",
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "language": "TypeScript",
-      "stargazers_count": 1447,
-      "forks_count": 300,
-      "open_issues_count": 33,
+      "stargazers_count": 1611,
+      "forks_count": 344,
+      "open_issues_count": 38,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -292,12 +261,40 @@
         "video-generation"
       ],
       "created_at": "2026-12-14T16:35:31Z",
-      "updated_at": "2026-12-18T21:20:52Z",
+      "updated_at": "2026-12-19T20:47:22Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
       },
       "readme_snippet": "🎬 Open-Source Alternative to Higgsfield &amp; LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits &amp; $100K Dramas\n  \n  \n  \n  \n  \n  \n  \n  \n  \nWorkspace · Quick Start · Agents · Showcase · Why OpenTV · Platforms &amp; Roadmap · Setup &amp; MCP · Community\nEnglish · 简体中文 · 日本語 · 한국어\n📺 Int"
+    },
+    {
+      "id": 1502267087,
+      "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "name": "uncensored-ai-photo-video-generator",
+      "owner": {
+        "login": "stefaniaeth2",
+        "avatar_url": "https://avatars.githubusercontent.com/u/225678868?v=4"
+      },
+      "html_url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "language": null,
+      "stargazers_count": 1442,
+      "forks_count": 2,
+      "open_issues_count": 0,
+      "topics": [
+        "adult-api",
+        "ai-image-generator-free",
+        "chatbot",
+        "chatbot-development",
+        "chatbots",
+        "nudity",
+        "uncensored-ai-image-video-generator"
+      ],
+      "created_at": "2026-12-18T16:12:00Z",
+      "updated_at": "2026-12-19T17:16:04Z",
+      "license": null,
+      "readme_snippet": "Check about for full reviews >"
     }
   ]
 }
