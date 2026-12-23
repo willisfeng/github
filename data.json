@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T22:50:09.168Z",
-  "query_date_range": "2026-12-15 ~ 2026-12-22",
-  "total_found": 2464052,
+  "updated_at": "2026-12-23T22:40:45.531Z",
+  "query_date_range": "2026-12-16 ~ 2026-12-23",
+  "total_found": 2457280,
   "count": 9,
   "repos": [
     {
@@ -15,12 +15,12 @@
       "html_url": "https://github.com/anthropics/rattle",
       "description": null,
       "language": "Rust",
-      "stargazers_count": 31463,
-      "forks_count": 2588,
-      "open_issues_count": 670,
+      "stargazers_count": 32378,
+      "forks_count": 2706,
+      "open_issues_count": 688,
       "topics": [],
       "created_at": "2026-12-17T15:10:54Z",
-      "updated_at": "2026-12-22T22:49:21Z",
+      "updated_at": "2026-12-23T22:39:57Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
@@ -38,12 +38,12 @@
       "html_url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": null,
-      "stargazers_count": 21915,
-      "forks_count": 607,
-      "open_issues_count": 174,
+      "stargazers_count": 23410,
+      "forks_count": 656,
+      "open_issues_count": 190,
       "topics": [],
       "created_at": "2026-12-19T13:24:49Z",
-      "updated_at": "2026-12-22T22:48:19Z",
+      "updated_at": "2026-12-23T22:35:23Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
@@ -61,12 +61,12 @@
       "html_url": "https://github.com/jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "language": "C",
-      "stargazers_count": 10549,
-      "forks_count": 1356,
-      "open_issues_count": 9,
+      "stargazers_count": 11015,
+      "forks_count": 1457,
+      "open_issues_count": 14,
       "topics": [],
       "created_at": "2026-12-17T08:51:46Z",
-      "updated_at": "2026-12-22T22:49:14Z",
+      "updated_at": "2026-12-23T22:32:05Z",
       "license": {
         "spdx_id": "AGPL-3.0",
         "key": "agpl-3.0"
@@ -74,27 +74,24 @@
       "readme_snippet": "NoModem: LTE on a $5 ESP32-S3\nNo modem chip. No SIM card. A real mobile network and real data.\n!chip\n!framework\n!10 MHz\n!20 MHz\n!licence\n&nbsp;&nbsp;&nbsp;\nAny ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board, built around an\nESP32-S3-WROOM-1U;its extra parts only h"
     },
     {
-      "id": 1499332805,
-      "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "name": "OPPO-Pad-Mini-macOS-Release",
+      "id": 1505220364,
+      "full_name": "21ar/open-ui",
+      "name": "open-ui",
       "owner": {
-        "login": "GuangYiDing",
-        "avatar_url": "https://avatars.githubusercontent.com/u/33063398?v=4"
+        "login": "21ar",
+        "avatar_url": "https://avatars.githubusercontent.com/u/77522916?v=4"
       },
-      "html_url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "language": "C++",
-      "stargazers_count": 3280,
-      "forks_count": 493,
-      "open_issues_count": 19,
+      "html_url": "https://github.com/21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "language": "Python",
+      "stargazers_count": 3560,
+      "forks_count": 385,
+      "open_issues_count": 3,
       "topics": [],
-      "created_at": "2026-12-16T14:12:21Z",
-      "updated_at": "2026-12-22T22:42:25Z",
-      "license": {
-        "spdx_id": "NOASSERTION",
-        "key": "other"
-      },
-      "readme_snippet": "OPPO Pad Mini (OPD2515) · 原生 macOS 27.3 掌上生产力\n简体中文 | English\n「Apple 十年不肯造的终极形态，我们亲手把它变成了现实。」\n把 iPadOS 灵魂级触控交互，原汁原味注入满血桌面级原生 macOS 27.3  \n塞进一台 8.8 英寸 · 2.5K (1680×2520) · 144Hz OLED · 5.39mm 超薄旗舰小平板！\n  \n    \n      \n      横屏生产力形态（90° · 2520×1680 · 144Hz OLED）\n      屏幕内为实机无损 PNG 直出 · 查看原图\n    \n    \n   "
+      "created_at": "2026-12-21T06:15:06Z",
+      "updated_at": "2026-12-23T22:38:33Z",
+      "license": null,
+      "readme_snippet": "Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents. Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying DESIGN.md guide to adapt the pattern to your project.\nOpen the gallery　 ·　 Browse apps　 ·　 Find an interaction　 ·　 AI guide"
     },
     {
       "id": 1502548912,
@@ -107,9 +104,9 @@
       "html_url": "https://github.com/Bndrwe/bob",
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "language": "Python",
-      "stargazers_count": 3036,
-      "forks_count": 268,
-      "open_issues_count": 45,
+      "stargazers_count": 3460,
+      "forks_count": 309,
+      "open_issues_count": 42,
       "topics": [
         "3d",
         "agents",
@@ -123,75 +120,35 @@
         "rendering"
       ],
       "created_at": "2026-12-18T20:56:48Z",
-      "updated_at": "2026-12-22T22:49:24Z",
+      "updated_at": "2026-12-23T22:36:35Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
-      "readme_snippet": "Bob\nA 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.\n> Bob is built for AI agents. You tell your agent what you want; it writes a short Bob script,\n> reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video.\n> To "
+      "readme_snippet": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.\n> Bob is built for AI agents. You tell your agent what you want; it writes a short Bob script,\n> reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video.\n> To edit"
     },
     {
-      "id": 1505220364,
-      "full_name": "21ar/open-ui",
-      "name": "open-ui",
+      "id": 1503106147,
+      "full_name": "khanhduytran0/3uFPSync",
+      "name": "3uFPSync",
       "owner": {
-        "login": "21ar",
-        "avatar_url": "https://avatars.githubusercontent.com/u/77522916?v=4"
+        "login": "khanhduytran0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/40482367?v=4"
       },
-      "html_url": "https://github.com/21ar/open-ui",
-      "description": null,
-      "language": "Swift",
-      "stargazers_count": 2630,
-      "forks_count": 297,
-      "open_issues_count": 2,
-      "topics": [],
-      "created_at": "2026-12-21T06:15:06Z",
-      "updated_at": "2026-12-22T22:43:49Z",
-      "license": null,
-      "readme_snippet": "Open UI is a library of 2,500+ UI interactions from 500+ apps for designers and AI agents. Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying DESIGN.md guide to adapt the pattern to your project.\nOpen the gallery　 ·　 Browse apps　 ·　 Find an interaction　 ·　 AI guide"
-    },
-    {
-      "id": 1499319429,
-      "full_name": "SirilLM/siri-llm",
-      "name": "siri-llm",
-      "owner": {
-        "login": "SirilLM",
-        "avatar_url": "https://avatars.githubusercontent.com/u/369719020?v=4"
-      },
-      "html_url": "https://github.com/SirilLM/siri-llm",
-      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "language": "JavaScript",
-      "stargazers_count": 2621,
-      "forks_count": 309,
-      "open_issues_count": 28,
-      "topics": [],
-      "created_at": "2026-12-16T14:01:50Z",
-      "updated_at": "2026-12-22T21:05:44Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "Siri 大模型\n  \n  \n  \n  \n  \n  \n简体中文 · English\n> 作者：baby。当前由 SirilLM/siri-llm 仓库维护。\nSurge、Loon、Quantumult X、Stash、Shadowrocket 通用：把 Siri 的通用问答和画图改成用你自己的大模型，不需要服务器。\n写作工具的「撰写」和视觉智能也一并接管，每一项都能单独开关，关掉的原样交给千问。\n支持 Grok、Claude、GPT、Gemini、DeepSeek，以及 OpenAI 兼容和 Claude 格式的中转，还能添加自己的服务商。\nGrok、ChatGPT、Gemini、Claude"
-    },
-    {
-      "id": 1499823223,
-      "full_name": "emberian/swarmholler",
-      "name": "swarmholler",
-      "owner": {
-        "login": "emberian",
-        "avatar_url": "https://avatars.githubusercontent.com/u/704250?v=4"
-      },
-      "html_url": "https://github.com/emberian/swarmholler",
-      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "html_url": "https://github.com/khanhduytran0/3uFPSync",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "language": "Python",
-      "stargazers_count": 2419,
-      "forks_count": 270,
-      "open_issues_count": 9,
+      "stargazers_count": 2082,
+      "forks_count": 356,
+      "open_issues_count": 1,
       "topics": [],
-      "created_at": "2026-12-16T21:24:57Z",
-      "updated_at": "2026-12-22T22:44:52Z",
-      "license": null,
-      "readme_snippet": "Swarmholler\nSwarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.\nWhen you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it "
+      "created_at": "2026-12-19T10:07:18Z",
+      "updated_at": "2026-12-23T22:06:57Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "3uFPSync\nGoal: reuse 3uTools' own device-registration/AirFair sync service to allow\npermasigning of delisted apps (for example, LocalDevVPN) by moving a\nre-personalized IPA onto an iOS device, instead of reversing afsync.rq.\nFiles\n- run.py — runtime sync flow.\n- requirements.txt — Python dependencie"
     },
     {
       "id": 1501091344,
@@ -204,8 +161,8 @@
       "html_url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
       "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
       "language": "Python",
-      "stargazers_count": 2234,
-      "forks_count": 5,
+      "stargazers_count": 1928,
+      "forks_count": 6,
       "open_issues_count": 0,
       "topics": [
         "ai-futa-generator",
@@ -230,12 +187,69 @@
         "xxx"
       ],
       "created_at": "2026-12-17T18:51:24Z",
-      "updated_at": "2026-12-22T20:52:08Z",
+      "updated_at": "2026-12-23T21:21:39Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "Anime-AI-Image-Video-Generator"
+    },
+    {
+      "id": 1503764845,
+      "full_name": "PycKamil/skyfall",
+      "name": "skyfall",
+      "owner": {
+        "login": "PycKamil",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1215063?v=4"
+      },
+      "html_url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "language": "Swift",
+      "stargazers_count": 1779,
+      "forks_count": 103,
+      "open_issues_count": 38,
+      "topics": [],
+      "created_at": "2026-12-19T22:45:06Z",
+      "updated_at": "2026-12-23T22:40:16Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "Skyfall\n  A local-first computer-use agent for macOS.\n  Tell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action.\n  Download for macOS\n  Alpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup\n  \n  \n  \n  \n  \n  Build it ·\n  How it work"
+    },
+    {
+      "id": 1503702522,
+      "full_name": "Sudhendra/pretrain-index",
+      "name": "pretrain-index",
+      "owner": {
+        "login": "Sudhendra",
+        "avatar_url": "https://avatars.githubusercontent.com/u/14111214?v=4"
+      },
+      "html_url": "https://github.com/Sudhendra/pretrain-index",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "language": "TypeScript",
+      "stargazers_count": 1769,
+      "forks_count": 468,
+      "open_issues_count": 2,
+      "topics": [
+        "ai-agents",
+        "cloudflare-pages",
+        "foundation-models",
+        "knowledge-base",
+        "llm",
+        "machine-learning",
+        "mcp",
+        "mcp-server",
+        "multimodal",
+        "pretraining"
+      ],
+      "created_at": "2026-12-19T21:14:14Z",
+      "updated_at": "2026-12-23T21:59:30Z",
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "key": "other"
+      },
+      "readme_snippet": "pretrain-index\nLive: https://pretrainindex.org · Scalar API Docs: /docs/ · Remote MCP: https://pretrainindex.org/mcp · HF Dataset: Sudhendra/pretrain-index · Codeberg Mirror: Sudhendra/pretrain-index · Agent Playbook: /AGENTS.md\nA Markdown-first, agent-optimized index and lite-graph of foundation mo"
     }
   ]
 }
