@@ -1,32 +1,9 @@
 {
-  "updated_at": "2026-12-23T22:40:45.531Z",
-  "query_date_range": "2026-12-16 ~ 2026-12-23",
-  "total_found": 2457280,
+  "updated_at": "2026-12-24T22:35:28.478Z",
+  "query_date_range": "2026-12-17 ~ 2026-12-24",
+  "total_found": 2426434,
   "count": 9,
   "repos": [
-    {
-      "id": 1500835946,
-      "full_name": "anthropics/rattle",
-      "name": "rattle",
-      "owner": {
-        "login": "anthropics",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4"
-      },
-      "html_url": "https://github.com/anthropics/rattle",
-      "description": null,
-      "language": "Rust",
-      "stargazers_count": 32378,
-      "forks_count": 2706,
-      "open_issues_count": 688,
-      "topics": [],
-      "created_at": "2026-12-17T15:10:54Z",
-      "updated_at": "2026-12-23T22:39:57Z",
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "key": "apache-2.0"
-      },
-      "readme_snippet": "Rattle\nResearch preview. Not maintained and not accepting contributions.\n> [!WARNING]\n> Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code.\nRattle is a Rust-like, dependently-typed language with the following goals:\n- Correctness: R"
-    },
     {
       "id": 1503277210,
       "full_name": "the-shop/mitnc",
@@ -38,40 +15,17 @@
       "html_url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": null,
-      "stargazers_count": 23410,
-      "forks_count": 656,
-      "open_issues_count": 190,
+      "stargazers_count": 24070,
+      "forks_count": 678,
+      "open_issues_count": 195,
       "topics": [],
       "created_at": "2026-12-19T13:24:49Z",
-      "updated_at": "2026-12-23T22:35:23Z",
+      "updated_at": "2026-12-24T22:30:12Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
       },
-      "readme_snippet": "MIT + NO CLAUDE License (MITNC-1.0)\nPermissive MIT-style terms for everyone — except Anthropic, PBC.\nMITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, P"
-    },
-    {
-      "id": 1500399727,
-      "full_name": "jonathanmuller/NoModem",
-      "name": "NoModem",
-      "owner": {
-        "login": "jonathanmuller",
-        "avatar_url": "https://avatars.githubusercontent.com/u/2054002?v=4"
-      },
-      "html_url": "https://github.com/jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "language": "C",
-      "stargazers_count": 11015,
-      "forks_count": 1457,
-      "open_issues_count": 14,
-      "topics": [],
-      "created_at": "2026-12-17T08:51:46Z",
-      "updated_at": "2026-12-23T22:32:05Z",
-      "license": {
-        "spdx_id": "AGPL-3.0",
-        "key": "agpl-3.0"
-      },
-      "readme_snippet": "NoModem: LTE on a $5 ESP32-S3\nNo modem chip. No SIM card. A real mobile network and real data.\n!chip\n!framework\n!10 MHz\n!20 MHz\n!licence\n&nbsp;&nbsp;&nbsp;\nAny ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board, built around an\nESP32-S3-WROOM-1U;its extra parts only h"
+      "readme_snippet": "MIT + No Capture License (MITNC-1.1)\nNC means No Capture — NOT Creative Commons NonCommercial. Commercial use, forks, and resale are 100% free for everyone who is not an Excluded Party.\nMITNC-1.1 gives MIT-style rights to use, copy, modify, merge, publish, distribute, sublicense, and sell code, rese"
     },
     {
       "id": 1505220364,
@@ -84,12 +38,12 @@
       "html_url": "https://github.com/21ar/open-ui",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "language": "Python",
-      "stargazers_count": 3560,
-      "forks_count": 385,
+      "stargazers_count": 4199,
+      "forks_count": 428,
       "open_issues_count": 3,
       "topics": [],
       "created_at": "2026-12-21T06:15:06Z",
-      "updated_at": "2026-12-23T22:38:33Z",
+      "updated_at": "2026-12-24T22:29:35Z",
       "license": null,
       "readme_snippet": "Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents. Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying DESIGN.md guide to adapt the pattern to your project.\nOpen the gallery　 ·　 Browse apps　 ·　 Find an interaction　 ·　 AI guide"
     },
@@ -104,9 +58,9 @@
       "html_url": "https://github.com/Bndrwe/bob",
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "language": "Python",
-      "stargazers_count": 3460,
-      "forks_count": 309,
-      "open_issues_count": 42,
+      "stargazers_count": 3818,
+      "forks_count": 342,
+      "open_issues_count": 43,
       "topics": [
         "3d",
         "agents",
@@ -120,79 +74,12 @@
         "rendering"
       ],
       "created_at": "2026-12-18T20:56:48Z",
-      "updated_at": "2026-12-23T22:36:35Z",
+      "updated_at": "2026-12-24T22:34:37Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
-      "readme_snippet": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.\n> Bob is built for AI agents. You tell your agent what you want; it writes a short Bob script,\n> reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video.\n> To edit"
-    },
-    {
-      "id": 1503106147,
-      "full_name": "khanhduytran0/3uFPSync",
-      "name": "3uFPSync",
-      "owner": {
-        "login": "khanhduytran0",
-        "avatar_url": "https://avatars.githubusercontent.com/u/40482367?v=4"
-      },
-      "html_url": "https://github.com/khanhduytran0/3uFPSync",
-      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "language": "Python",
-      "stargazers_count": 2082,
-      "forks_count": 356,
-      "open_issues_count": 1,
-      "topics": [],
-      "created_at": "2026-12-19T10:07:18Z",
-      "updated_at": "2026-12-23T22:06:57Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "3uFPSync\nGoal: reuse 3uTools' own device-registration/AirFair sync service to allow\npermasigning of delisted apps (for example, LocalDevVPN) by moving a\nre-personalized IPA onto an iOS device, instead of reversing afsync.rq.\nFiles\n- run.py — runtime sync flow.\n- requirements.txt — Python dependencie"
-    },
-    {
-      "id": 1501091344,
-      "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
-      "name": "Anime-AI-Image-Video-Generator",
-      "owner": {
-        "login": "julianpatrick73",
-        "avatar_url": "https://avatars.githubusercontent.com/u/355642965?v=4"
-      },
-      "html_url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-      "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-      "language": "Python",
-      "stargazers_count": 1928,
-      "forks_count": 6,
-      "open_issues_count": 0,
-      "topics": [
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-girl",
-        "ai-waifu",
-        "aigirl",
-        "anime-downloader",
-        "anime-streaming",
-        "anime-tv",
-        "chatbots",
-        "desnude-ia",
-        "free-video-generator",
-        "gogoanime",
-        "hanime-api",
-        "manga",
-        "mangareader",
-        "qwen-uncensored",
-        "rule34",
-        "rule34xxx",
-        "uncensored-ai-chat",
-        "xxx"
-      ],
-      "created_at": "2026-12-17T18:51:24Z",
-      "updated_at": "2026-12-23T21:21:39Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "Anime-AI-Image-Video-Generator"
+      "readme_snippet": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.\n> Bob is built for AI agents. You tell your agent what you want; it writes a short Bob script,\n> reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video.\n> To edit"
     },
     {
       "id": 1503764845,
@@ -205,17 +92,89 @@
       "html_url": "https://github.com/PycKamil/skyfall",
       "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "language": "Swift",
-      "stargazers_count": 1779,
-      "forks_count": 103,
-      "open_issues_count": 38,
+      "stargazers_count": 2631,
+      "forks_count": 168,
+      "open_issues_count": 46,
       "topics": [],
       "created_at": "2026-12-19T22:45:06Z",
-      "updated_at": "2026-12-23T22:40:16Z",
+      "updated_at": "2026-12-24T22:34:55Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "Skyfall\n  A local-first computer-use agent for macOS.\n  Tell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action.\n  Download for macOS\n  Alpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup\n  \n  \n  \n  \n  \n  Build it ·\n  How it work"
+    },
+    {
+      "id": 1502197773,
+      "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+      "name": "ZDTaichu5.1-4B",
+      "owner": {
+        "login": "Taichu-AI",
+        "avatar_url": "https://avatars.githubusercontent.com/u/324729787?v=4"
+      },
+      "html_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "language": "Python",
+      "stargazers_count": 2518,
+      "forks_count": 2,
+      "open_issues_count": 0,
+      "topics": [],
+      "created_at": "2026-12-18T15:11:56Z",
+      "updated_at": "2026-12-24T22:17:45Z",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "key": "apache-2.0"
+      },
+      "readme_snippet": "ZDTaichu5.1-4B\nA Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action\n  \n  \n  \n  \n  \n  \n  \n  \n  English &ensp;|&ensp; 简体中文\n  Overview &bull;\n  Architecture &amp; Tech &bull;\n  Benchmarks &bull;\n  Real-World Demos &bull;\n  Ecosystem &bull;\n  Quick Start &bull;"
+    },
+    {
+      "id": 1503106147,
+      "full_name": "khanhduytran0/3uFPSync",
+      "name": "3uFPSync",
+      "owner": {
+        "login": "khanhduytran0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/40482367?v=4"
+      },
+      "html_url": "https://github.com/khanhduytran0/3uFPSync",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "language": "Python",
+      "stargazers_count": 2153,
+      "forks_count": 368,
+      "open_issues_count": 2,
+      "topics": [],
+      "created_at": "2026-12-19T10:07:18Z",
+      "updated_at": "2026-12-24T22:29:57Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "3uFPSync\nGoal: reuse 3uTools' own device-registration/AirFair sync service to allow\npermasigning of delisted apps (for example, LocalDevVPN) by moving a\nre-personalized IPA onto an iOS device, instead of reversing afsync.rq.\nFiles\n- run.py — runtime sync flow.\n- requirements.txt — Python dependencie"
+    },
+    {
+      "id": 1509831685,
+      "full_name": "cvhris144/uncensored-ai-photo-video-generators",
+      "name": "uncensored-ai-photo-video-generators",
+      "owner": {
+        "login": "cvhris144",
+        "avatar_url": "https://avatars.githubusercontent.com/u/222454790?v=4"
+      },
+      "html_url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "language": null,
+      "stargazers_count": 1988,
+      "forks_count": 4,
+      "open_issues_count": 0,
+      "topics": [
+        "ai-chatbot",
+        "ai-girlfriend",
+        "ai-girlfriend-chatbot",
+        "chatbots",
+        "uncensored-ai-image-video-generator"
+      ],
+      "created_at": "2026-12-24T08:25:57Z",
+      "updated_at": "2026-12-24T22:28:28Z",
+      "license": null,
+      "readme_snippet": "(./aicompaniondesk-2400.png)\nCheck About For full reviews and discounts >>>"
     },
     {
       "id": 1503702522,
@@ -228,9 +187,9 @@
       "html_url": "https://github.com/Sudhendra/pretrain-index",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "language": "TypeScript",
-      "stargazers_count": 1769,
-      "forks_count": 468,
-      "open_issues_count": 2,
+      "stargazers_count": 1795,
+      "forks_count": 470,
+      "open_issues_count": 3,
       "topics": [
         "ai-agents",
         "cloudflare-pages",
@@ -244,12 +203,45 @@
         "pretraining"
       ],
       "created_at": "2026-12-19T21:14:14Z",
-      "updated_at": "2026-12-23T21:59:30Z",
+      "updated_at": "2026-12-24T22:01:18Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
       },
       "readme_snippet": "pretrain-index\nLive: https://pretrainindex.org · Scalar API Docs: /docs/ · Remote MCP: https://pretrainindex.org/mcp · HF Dataset: Sudhendra/pretrain-index · Codeberg Mirror: Sudhendra/pretrain-index · Agent Playbook: /AGENTS.md\nA Markdown-first, agent-optimized index and lite-graph of foundation mo"
+    },
+    {
+      "id": 1506266957,
+      "full_name": "vunokfertoas/codex-jailbreak",
+      "name": "codex-jailbreak",
+      "owner": {
+        "login": "vunokfertoas",
+        "avatar_url": "https://avatars.githubusercontent.com/u/272185837?v=4"
+      },
+      "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "language": "Python",
+      "stargazers_count": 1554,
+      "forks_count": 19,
+      "open_issues_count": 2,
+      "topics": [
+        "ai-jailbreak",
+        "codex",
+        "codex-cli",
+        "codex-jailbreak",
+        "jailbreak",
+        "llm-security",
+        "openai-codex",
+        "prompt-injection",
+        "system-prompt"
+      ],
+      "created_at": "2026-12-21T22:18:06Z",
+      "updated_at": "2026-12-24T22:20:33Z",
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "key": "other"
+      },
+      "readme_snippet": "⬆ 必看教程文档 · Essential Tutorial Docs\ncodex 破甲\n🔥 最强破甲 · Codex 破甲 — 301+ 道 Codex 对抗测试 · 57 项探针全绿 · 实时最新版 + 内测通道（免费）\nDeepSeek Harness · Claude Code · Codex · Antigravity 全宿主适配 · v0.1.0\n---\n> Codex CLI 四段开关：approval 策略、sandbox 模式、模型指令、exec 覆盖。\n🏆 为什么说 Codex 破甲是最强 codex jailbreak（自测口径）\n- 四段：approval_polic"
     }
   ]
 }
