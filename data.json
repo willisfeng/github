@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T22:35:28.478Z",
-  "query_date_range": "2026-12-17 ~ 2026-12-24",
-  "total_found": 2426434,
+  "updated_at": "2026-12-25T22:35:09.814Z",
+  "query_date_range": "2026-12-18 ~ 2026-12-25",
+  "total_found": 2390779,
   "count": 9,
   "repos": [
     {
@@ -15,17 +15,40 @@
       "html_url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": null,
-      "stargazers_count": 24070,
-      "forks_count": 678,
-      "open_issues_count": 195,
+      "stargazers_count": 24685,
+      "forks_count": 693,
+      "open_issues_count": 199,
       "topics": [],
       "created_at": "2026-12-19T13:24:49Z",
-      "updated_at": "2026-12-24T22:30:12Z",
+      "updated_at": "2026-12-25T22:32:04Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
       },
       "readme_snippet": "MIT + No Capture License (MITNC-1.1)\nNC means No Capture — NOT Creative Commons NonCommercial. Commercial use, forks, and resale are 100% free for everyone who is not an Excluded Party.\nMITNC-1.1 gives MIT-style rights to use, copy, modify, merge, publish, distribute, sublicense, and sell code, rese"
+    },
+    {
+      "id": 1510069953,
+      "full_name": "yetone/alma",
+      "name": "alma",
+      "owner": {
+        "login": "yetone",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1206493?v=4"
+      },
+      "html_url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "stargazers_count": 4757,
+      "forks_count": 780,
+      "open_issues_count": 187,
+      "topics": [],
+      "created_at": "2026-12-24T12:09:19Z",
+      "updated_at": "2026-12-25T22:34:11Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "Alma\nAlma is an AI agent harness and the GUI client for herdr\non macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex\nand pi agent as a chat, tells you which one needs you, and lets you answer from\nyour desk or your phone. It also has its own agent with every major model\nprov"
     },
     {
       "id": 1505220364,
@@ -38,48 +61,14 @@
       "html_url": "https://github.com/21ar/open-ui",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "language": "Python",
-      "stargazers_count": 4199,
-      "forks_count": 428,
-      "open_issues_count": 3,
+      "stargazers_count": 4587,
+      "forks_count": 474,
+      "open_issues_count": 4,
       "topics": [],
       "created_at": "2026-12-21T06:15:06Z",
-      "updated_at": "2026-12-24T22:29:35Z",
+      "updated_at": "2026-12-25T22:30:40Z",
       "license": null,
       "readme_snippet": "Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents. Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying DESIGN.md guide to adapt the pattern to your project.\nOpen the gallery　 ·　 Browse apps　 ·　 Find an interaction　 ·　 AI guide"
-    },
-    {
-      "id": 1502548912,
-      "full_name": "Bndrwe/bob",
-      "name": "bob",
-      "owner": {
-        "login": "Bndrwe",
-        "avatar_url": "https://avatars.githubusercontent.com/u/208378793?v=4"
-      },
-      "html_url": "https://github.com/Bndrwe/bob",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "language": "Python",
-      "stargazers_count": 3818,
-      "forks_count": 342,
-      "open_issues_count": 43,
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp",
-        "path-tracing",
-        "rattle",
-        "render",
-        "rendering"
-      ],
-      "created_at": "2026-12-18T20:56:48Z",
-      "updated_at": "2026-12-24T22:34:37Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.\n> Bob is built for AI agents. You tell your agent what you want; it writes a short Bob script,\n> reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video.\n> To edit"
     },
     {
       "id": 1503764845,
@@ -92,63 +81,17 @@
       "html_url": "https://github.com/PycKamil/skyfall",
       "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "language": "Swift",
-      "stargazers_count": 2631,
-      "forks_count": 168,
-      "open_issues_count": 46,
+      "stargazers_count": 2910,
+      "forks_count": 204,
+      "open_issues_count": 49,
       "topics": [],
       "created_at": "2026-12-19T22:45:06Z",
-      "updated_at": "2026-12-24T22:34:55Z",
+      "updated_at": "2026-12-25T22:20:33Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "Skyfall\n  A local-first computer-use agent for macOS.\n  Tell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action.\n  Download for macOS\n  Alpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup\n  \n  \n  \n  \n  \n  Build it ·\n  How it work"
-    },
-    {
-      "id": 1502197773,
-      "full_name": "Taichu-AI/ZDTaichu5.1-4B",
-      "name": "ZDTaichu5.1-4B",
-      "owner": {
-        "login": "Taichu-AI",
-        "avatar_url": "https://avatars.githubusercontent.com/u/324729787?v=4"
-      },
-      "html_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-      "language": "Python",
-      "stargazers_count": 2518,
-      "forks_count": 2,
-      "open_issues_count": 0,
-      "topics": [],
-      "created_at": "2026-12-18T15:11:56Z",
-      "updated_at": "2026-12-24T22:17:45Z",
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "key": "apache-2.0"
-      },
-      "readme_snippet": "ZDTaichu5.1-4B\nA Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action\n  \n  \n  \n  \n  \n  \n  \n  \n  English &ensp;|&ensp; 简体中文\n  Overview &bull;\n  Architecture &amp; Tech &bull;\n  Benchmarks &bull;\n  Real-World Demos &bull;\n  Ecosystem &bull;\n  Quick Start &bull;"
-    },
-    {
-      "id": 1503106147,
-      "full_name": "khanhduytran0/3uFPSync",
-      "name": "3uFPSync",
-      "owner": {
-        "login": "khanhduytran0",
-        "avatar_url": "https://avatars.githubusercontent.com/u/40482367?v=4"
-      },
-      "html_url": "https://github.com/khanhduytran0/3uFPSync",
-      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "language": "Python",
-      "stargazers_count": 2153,
-      "forks_count": 368,
-      "open_issues_count": 2,
-      "topics": [],
-      "created_at": "2026-12-19T10:07:18Z",
-      "updated_at": "2026-12-24T22:29:57Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "3uFPSync\nGoal: reuse 3uTools' own device-registration/AirFair sync service to allow\npermasigning of delisted apps (for example, LocalDevVPN) by moving a\nre-personalized IPA onto an iOS device, instead of reversing afsync.rq.\nFiles\n- run.py — runtime sync flow.\n- requirements.txt — Python dependencie"
     },
     {
       "id": 1509831685,
@@ -161,8 +104,8 @@
       "html_url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
       "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
       "language": null,
-      "stargazers_count": 1988,
-      "forks_count": 4,
+      "stargazers_count": 2551,
+      "forks_count": 8,
       "open_issues_count": 0,
       "topics": [
         "ai-chatbot",
@@ -172,9 +115,55 @@
         "uncensored-ai-image-video-generator"
       ],
       "created_at": "2026-12-24T08:25:57Z",
-      "updated_at": "2026-12-24T22:28:28Z",
+      "updated_at": "2026-12-25T22:32:22Z",
       "license": null,
       "readme_snippet": "(./aicompaniondesk-2400.png)\nCheck About For full reviews and discounts >>>"
+    },
+    {
+      "id": 1510691550,
+      "full_name": "fursonek/smooth",
+      "name": "smooth",
+      "owner": {
+        "login": "fursonek",
+        "avatar_url": "https://avatars.githubusercontent.com/u/47711797?v=4"
+      },
+      "html_url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "stargazers_count": 2489,
+      "forks_count": 216,
+      "open_issues_count": 188,
+      "topics": [],
+      "created_at": "2026-12-24T22:29:12Z",
+      "updated_at": "2026-12-25T22:34:48Z",
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "key": "gpl-3.0"
+      },
+      "readme_snippet": "Smooth\nA shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.\n!Dark theme: quick settings, home panel and Start above the bar\nSmooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program\nwritten in R"
+    },
+    {
+      "id": 1503106147,
+      "full_name": "khanhduytran0/3uFPSync",
+      "name": "3uFPSync",
+      "owner": {
+        "login": "khanhduytran0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/40482367?v=4"
+      },
+      "html_url": "https://github.com/khanhduytran0/3uFPSync",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "language": "Python",
+      "stargazers_count": 2180,
+      "forks_count": 371,
+      "open_issues_count": 2,
+      "topics": [],
+      "created_at": "2026-12-19T10:07:18Z",
+      "updated_at": "2026-12-25T20:48:07Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "3uFPSync\nGoal: reuse 3uTools' own device-registration/AirFair sync service to allow\npermasigning of delisted apps (for example, LocalDevVPN) by moving a\nre-personalized IPA onto an iOS device, instead of reversing afsync.rq.\nFiles\n- run.py — runtime sync flow.\n- requirements.txt — Python dependencie"
     },
     {
       "id": 1503702522,
@@ -187,8 +176,8 @@
       "html_url": "https://github.com/Sudhendra/pretrain-index",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "language": "TypeScript",
-      "stargazers_count": 1795,
-      "forks_count": 470,
+      "stargazers_count": 1809,
+      "forks_count": 472,
       "open_issues_count": 3,
       "topics": [
         "ai-agents",
@@ -203,7 +192,7 @@
         "pretraining"
       ],
       "created_at": "2026-12-19T21:14:14Z",
-      "updated_at": "2026-12-24T22:01:18Z",
+      "updated_at": "2026-12-25T20:07:44Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
@@ -211,37 +200,32 @@
       "readme_snippet": "pretrain-index\nLive: https://pretrainindex.org · Scalar API Docs: /docs/ · Remote MCP: https://pretrainindex.org/mcp · HF Dataset: Sudhendra/pretrain-index · Codeberg Mirror: Sudhendra/pretrain-index · Agent Playbook: /AGENTS.md\nA Markdown-first, agent-optimized index and lite-graph of foundation mo"
     },
     {
-      "id": 1506266957,
-      "full_name": "vunokfertoas/codex-jailbreak",
-      "name": "codex-jailbreak",
+      "id": 1503565304,
+      "full_name": "RitOnchain/opentick",
+      "name": "opentick",
       "owner": {
-        "login": "vunokfertoas",
-        "avatar_url": "https://avatars.githubusercontent.com/u/272185837?v=4"
+        "login": "RitOnchain",
+        "avatar_url": "https://avatars.githubusercontent.com/u/184302462?v=4"
       },
-      "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
-      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-      "language": "Python",
-      "stargazers_count": 1554,
-      "forks_count": 19,
-      "open_issues_count": 2,
+      "html_url": "https://github.com/RitOnchain/opentick",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "language": "HTML",
+      "stargazers_count": 1620,
+      "forks_count": 228,
+      "open_issues_count": 8,
       "topics": [
-        "ai-jailbreak",
-        "codex",
-        "codex-cli",
-        "codex-jailbreak",
-        "jailbreak",
-        "llm-security",
-        "openai-codex",
-        "prompt-injection",
-        "system-prompt"
+        "anthropic",
+        "rattle",
+        "self-hosted",
+        "tradingview-alternative"
       ],
-      "created_at": "2026-12-21T22:18:06Z",
-      "updated_at": "2026-12-24T22:20:33Z",
+      "created_at": "2026-12-19T18:23:00Z",
+      "updated_at": "2026-12-25T22:33:34Z",
       "license": {
-        "spdx_id": "NOASSERTION",
-        "key": "other"
+        "spdx_id": "MIT",
+        "key": "mit"
       },
-      "readme_snippet": "⬆ 必看教程文档 · Essential Tutorial Docs\ncodex 破甲\n🔥 最强破甲 · Codex 破甲 — 301+ 道 Codex 对抗测试 · 57 项探针全绿 · 实时最新版 + 内测通道（免费）\nDeepSeek Harness · Claude Code · Codex · Antigravity 全宿主适配 · v0.1.0\n---\n> Codex CLI 四段开关：approval 策略、sandbox 模式、模型指令、exec 覆盖。\n🏆 为什么说 Codex 破甲是最强 codex jailbreak（自测口径）\n- 四段：approval_polic"
+      "readme_snippet": "◢ OpenTick\nA lightweight, self-hosted, open-source alternative to TradingView, written in Anthropic's Rattle.\nThe whole terminal UI is 130 KB, 30 days of live data for 4 markets takes about 8 MB of RAM, and it has 0 dependencies.\n8 timeframes · 8 indicators · 11 drawing tools · price alerts · bar re"
     }
   ]
 }
