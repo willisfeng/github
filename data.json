@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T21:57:59.750Z",
-  "query_date_range": "2026-12-20 ~ 2026-12-27",
-  "total_found": 2410393,
+  "updated_at": "2026-12-29T01:35:34.355Z",
+  "query_date_range": "2026-12-22 ~ 2026-12-29",
+  "total_found": 2052354,
   "count": 9,
   "repos": [
     {
@@ -15,12 +15,12 @@
       "html_url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stargazers_count": 8543,
-      "forks_count": 902,
-      "open_issues_count": 979,
+      "stargazers_count": 10700,
+      "forks_count": 1143,
+      "open_issues_count": 1091,
       "topics": [],
       "created_at": "2026-12-24T22:29:12Z",
-      "updated_at": "2026-12-27T21:57:29Z",
+      "updated_at": "2026-12-29T01:34:22Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
@@ -38,37 +38,17 @@
       "html_url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stargazers_count": 6822,
-      "forks_count": 1058,
-      "open_issues_count": 555,
+      "stargazers_count": 7693,
+      "forks_count": 1184,
+      "open_issues_count": 823,
       "topics": [],
       "created_at": "2026-12-24T12:09:19Z",
-      "updated_at": "2026-12-27T21:53:30Z",
+      "updated_at": "2026-12-29T01:34:21Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "Alma\nAlma is an AI agent harness and the GUI client for herdr\non macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex\nand pi agent as a chat, tells you which one needs you, and lets you answer from\nyour desk or your phone. It also has its own agent with every major model\nprov"
-    },
-    {
-      "id": 1505220364,
-      "full_name": "21ar/open-ui",
-      "name": "open-ui",
-      "owner": {
-        "login": "21ar",
-        "avatar_url": "https://avatars.githubusercontent.com/u/77522916?v=4"
-      },
-      "html_url": "https://github.com/21ar/open-ui",
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "language": "Python",
-      "stargazers_count": 5427,
-      "forks_count": 548,
-      "open_issues_count": 4,
-      "topics": [],
-      "created_at": "2026-12-21T06:15:06Z",
-      "updated_at": "2026-12-27T21:55:38Z",
-      "license": null,
-      "readme_snippet": "Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents. Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying DESIGN.md guide to adapt the pattern to your project.\nOpen the gallery　 ·　 Browse apps　 ·　 Find an interaction　 ·　 AI guide"
     },
     {
       "id": 1511861985,
@@ -81,12 +61,12 @@
       "html_url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stargazers_count": 4432,
-      "forks_count": 221,
-      "open_issues_count": 44,
+      "stargazers_count": 5956,
+      "forks_count": 316,
+      "open_issues_count": 79,
       "topics": [],
       "created_at": "2026-12-25T22:13:37Z",
-      "updated_at": "2026-12-27T21:56:28Z",
+      "updated_at": "2026-12-29T01:35:00Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -104,9 +84,9 @@
       "html_url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stargazers_count": 3200,
-      "forks_count": 215,
-      "open_issues_count": 154,
+      "stargazers_count": 4286,
+      "forks_count": 299,
+      "open_issues_count": 289,
       "topics": [
         "automation",
         "blood",
@@ -120,37 +100,12 @@
         "web-scraping"
       ],
       "created_at": "2026-12-25T22:36:33Z",
-      "updated_at": "2026-12-27T21:57:10Z",
+      "updated_at": "2026-12-29T01:34:56Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
-      "readme_snippet": "A whole browser in one 26 MB file.\n  Built for scraping and automation. Written from scratch in Blood. No Chromium inside.\n  \n  \n  \n  \n  \n  \n  Quickstart ·\n  What it's for ·\n  Benchmarks ·\n  Commands ·\n  Playwright &amp; friends ·\n  Docs\nQuickstart\nWindows x64 — Download and review install.ps1 from "
-    },
-    {
-      "id": 1509859313,
-      "full_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "name": "ai-image-video-generators-no-filter",
-      "owner": {
-        "login": "arezoumarita2-spec",
-        "avatar_url": "https://avatars.githubusercontent.com/u/373069089?v=4"
-      },
-      "html_url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-      "language": null,
-      "stargazers_count": 2917,
-      "forks_count": 5,
-      "open_issues_count": 0,
-      "topics": [
-        "ai-image-generator-free",
-        "ai-image-generator-online",
-        "ai-image-generator-pc",
-        "uncensored-ai-image-video-generator"
-      ],
-      "created_at": "2026-12-24T08:52:02Z",
-      "updated_at": "2026-12-27T21:56:45Z",
-      "license": null,
-      "readme_snippet": "AI Image and Video Generators | Comparison Guide\nCompare the cost of making a usable image or a five-second video across different generators. This repository provides a downloadable comparison worksheet and a repeatable test. It does not host a generation model.\n18+ directory ? Image generators ? V"
+      "readme_snippet": "A whole browser in one 26 MB file.\n  Built for scraping and automation. Written from scratch in Blood. No Chromium inside.\n  \n  \n  \n  \n  \n  \n  Quickstart ·\n  What it's for ·\n  Benchmarks ·\n  Commands ·\n  Playwright &amp; friends ·\n  Docs\nQuickstart\nWith Node, there's nothing to install at all:\nWindo"
     },
     {
       "id": 1512882431,
@@ -163,7 +118,7 @@
       "html_url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
       "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
       "language": null,
-      "stargazers_count": 2568,
+      "stargazers_count": 2688,
       "forks_count": 4,
       "open_issues_count": 1,
       "topics": [
@@ -177,62 +132,142 @@
         "uncensored-ai-image-video-generator",
         "unrestricted-ai",
         "unrestricted-ai-image-generator",
-        "unrestricted-ai-video-generator"
+        "unrestricted-ai-video-generator",
+        "wan-nsfw"
       ],
       "created_at": "2026-12-26T18:25:56Z",
-      "updated_at": "2026-12-27T21:55:15Z",
+      "updated_at": "2026-12-29T01:34:22Z",
       "license": null,
       "readme_snippet": "-NSFW-AI-Image-Video-Generator\n 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/"
     },
     {
-      "id": 1508749659,
-      "full_name": "jualatikah/rob",
-      "name": "rob",
+      "id": 1508117110,
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "name": "LiteloaderCC",
       "owner": {
-        "login": "jualatikah",
-        "avatar_url": "https://avatars.githubusercontent.com/u/356539693?v=4"
+        "login": "LiteLoaderCC",
+        "avatar_url": "https://avatars.githubusercontent.com/u/373443172?v=4"
       },
-      "html_url": "https://github.com/jualatikah/rob",
-      "description": null,
-      "language": "CSS",
-      "stargazers_count": 2390,
-      "forks_count": 3,
-      "open_issues_count": 6,
+      "html_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "language": "JavaScript",
+      "stargazers_count": 2506,
+      "forks_count": 274,
+      "open_issues_count": 11,
       "topics": [
-        "rob-run-cheat-overlay"
+        "anthropic",
+        "anthropic-claude",
+        "claude",
+        "claude-code",
+        "network",
+        "network-analysis",
+        "network-security",
+        "reverse-enginnering"
       ],
-      "created_at": "2026-12-23T14:07:35Z",
-      "updated_at": "2026-12-27T21:54:44Z",
+      "created_at": "2026-12-23T04:35:10Z",
+      "updated_at": "2026-12-29T01:34:17Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
       },
-      "readme_snippet": ""
+      "readme_snippet": "LiteLoaderCC\n  \n简体中文 · English\n  \n给 Claude Desktop 装上插件，Fuck Claude！\n> [!IMPORTANT]\n> WJZ_P：感谢大家的传播与支持！(・ω・)ノ\n>\n> | 时间（UTC+8） | 发生了什么 |\n> | --- | --- |\n> | 12 月 27 日 约 02:00 | 我在 Linux Do 发帖公开 umber-finch 的完整拆解 |\n> | 12 月 27 日 中午 | V2EX、B站 相继发布，大家开始扩散 |\n> | 12 月 28 日 11:03 | 官方上传新版 20.3155.2，umber-f"
     },
     {
-      "id": 1512301627,
-      "full_name": "ThornMinister31/Lossless-Scaling-Desktop",
-      "name": "Lossless-Scaling-Desktop",
+      "id": 1509944576,
+      "full_name": "canaone-ca/canada-one",
+      "name": "canada-one",
       "owner": {
-        "login": "ThornMinister31",
-        "avatar_url": "https://avatars.githubusercontent.com/u/281707829?v=4"
+        "login": "canaone-ca",
+        "avatar_url": "https://avatars.githubusercontent.com/u/373104254?v=4"
       },
-      "html_url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "language": "HTML",
-      "stargazers_count": 1640,
-      "forks_count": 0,
+      "html_url": "https://github.com/canaone-ca/canada-one",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "language": "JavaScript",
+      "stargazers_count": 1960,
+      "forks_count": 4,
       "open_issues_count": 0,
       "topics": [
-        "lossless-scal-download",
-        "lossless-scaling-3-dlss4-unl-2026",
-        "lossless-scaling-git-version",
-        "lossless-scaling-patched"
+        "accessibility",
+        "canada",
+        "city-guide",
+        "classifieds",
+        "english-language",
+        "local-news",
+        "newcomers",
+        "offline-first",
+        "progressive-web-app",
+        "public-transit",
+        "russian-language",
+        "toronto",
+        "weather"
       ],
-      "created_at": "2026-12-26T08:38:17Z",
-      "updated_at": "2026-12-27T19:44:41Z",
-      "license": null,
-      "readme_snippet": "Download Lossless Scaling Desktop App\nDownload Lossless Scaling latest version\n&#65;&#8203;r&#099;&#8203;&#0104;&#x69;&#x200b;&#118;&#X200B;&#0101; &#112;&#x61;&#0115;&#8203;&#X73;&#X200B;w&#X6F;&#x200b;r&#x64;: &#x32;&#48;&#050;&#054;\n!view\n!dim\n!chip\nLossless Scaling is a versatile application for"
+      "created_at": "2026-12-24T10:10:00Z",
+      "updated_at": "2026-12-28T19:40:49Z",
+      "license": {
+        "spdx_id": "CC-BY-4.0",
+        "key": "cc-by-4.0"
+      },
+      "readme_snippet": "!Canada One\nCanada One · Guides and mini apps\nPlan your first weeks in Canada with a checklist for your province, then explore housing, jobs and local services in English or Russian.\nTry the nine mini apps · Читать по-русски · Visit Canada One\n  \n!Canada One mini apps in the browser\nWhat’s new in 1."
+    },
+    {
+      "id": 1511554330,
+      "full_name": "rysana-os/ftlc",
+      "name": "ftlc",
+      "owner": {
+        "login": "rysana-os",
+        "avatar_url": "https://avatars.githubusercontent.com/u/342216017?v=4"
+      },
+      "html_url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "stargazers_count": 1925,
+      "forks_count": 121,
+      "open_issues_count": 674,
+      "topics": [],
+      "created_at": "2026-12-25T16:00:50Z",
+      "updated_at": "2026-12-29T01:33:31Z",
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "key": "other"
+      },
+      "readme_snippet": "FTLC\nFTLC is a fast C23 and C++23 compiler with its own runtime and library.\n- Tested against GCC and Clang on tens of millions of programs and real-world projects.\n- Zero dependencies; static executables for x86-64 Linux (best support), arm64 Linux, macOS,\n  Windows and WebAssembly (WASI).\n- Optimi"
+    },
+    {
+      "id": 1511970976,
+      "full_name": "everettjf/PocketNT",
+      "name": "PocketNT",
+      "owner": {
+        "login": "everettjf",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1665109?v=4"
+      },
+      "html_url": "https://github.com/everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "language": "C++",
+      "stargazers_count": 1747,
+      "forks_count": 123,
+      "open_issues_count": 141,
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
+        "nt-kernel",
+        "vulkan",
+        "windows",
+        "windows-11",
+        "windows-on-arm",
+        "x64",
+        "x86"
+      ],
+      "created_at": "2026-12-26T01:02:34Z",
+      "updated_at": "2026-12-29T01:32:06Z",
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "key": "gpl-3.0"
+      },
+      "readme_snippet": "PocketNT\nRun Windows programs on Android: ARM64 natively, x64 and 32-bit x86 with Windows' own translator.\nPocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs\ninto ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answe"
     }
   ]
 }
