@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T01:35:34.355Z",
+  "updated_at": "2026-12-29T23:14:19.879Z",
   "query_date_range": "2026-12-22 ~ 2026-12-29",
-  "total_found": 2052354,
+  "total_found": 2385662,
   "count": 9,
   "repos": [
     {
@@ -15,12 +15,12 @@
       "html_url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stargazers_count": 10700,
-      "forks_count": 1143,
-      "open_issues_count": 1091,
+      "stargazers_count": 11992,
+      "forks_count": 1323,
+      "open_issues_count": 523,
       "topics": [],
       "created_at": "2026-12-24T22:29:12Z",
-      "updated_at": "2026-12-29T01:34:22Z",
+      "updated_at": "2026-12-29T23:11:56Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
@@ -38,12 +38,12 @@
       "html_url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stargazers_count": 7693,
-      "forks_count": 1184,
-      "open_issues_count": 823,
+      "stargazers_count": 8029,
+      "forks_count": 1265,
+      "open_issues_count": 1079,
       "topics": [],
       "created_at": "2026-12-24T12:09:19Z",
-      "updated_at": "2026-12-29T01:34:21Z",
+      "updated_at": "2026-12-29T22:50:50Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -61,12 +61,12 @@
       "html_url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stargazers_count": 5956,
-      "forks_count": 316,
-      "open_issues_count": 79,
+      "stargazers_count": 6826,
+      "forks_count": 381,
+      "open_issues_count": 92,
       "topics": [],
       "created_at": "2026-12-25T22:13:37Z",
-      "updated_at": "2026-12-29T01:35:00Z",
+      "updated_at": "2026-12-29T23:12:31Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -84,9 +84,9 @@
       "html_url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stargazers_count": 4286,
-      "forks_count": 299,
-      "open_issues_count": 289,
+      "stargazers_count": 4931,
+      "forks_count": 367,
+      "open_issues_count": 465,
       "topics": [
         "automation",
         "blood",
@@ -100,45 +100,12 @@
         "web-scraping"
       ],
       "created_at": "2026-12-25T22:36:33Z",
-      "updated_at": "2026-12-29T01:34:56Z",
+      "updated_at": "2026-12-29T23:13:55Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
       "readme_snippet": "A whole browser in one 26 MB file.\n  Built for scraping and automation. Written from scratch in Blood. No Chromium inside.\n  \n  \n  \n  \n  \n  \n  Quickstart ·\n  What it's for ·\n  Benchmarks ·\n  Commands ·\n  Playwright &amp; friends ·\n  Docs\nQuickstart\nWith Node, there's nothing to install at all:\nWindo"
-    },
-    {
-      "id": 1512882431,
-      "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
-      "name": "-NSFW-AI-Image-Video-Generator",
-      "owner": {
-        "login": "User-fpj",
-        "avatar_url": "https://avatars.githubusercontent.com/u/371043138?v=4"
-      },
-      "html_url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-      "language": null,
-      "stargazers_count": 2688,
-      "forks_count": 4,
-      "open_issues_count": 1,
-      "topics": [
-        "ai-chatbot",
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-generated-futa",
-        "ai-image-generator-free",
-        "image-to-video-ai",
-        "uncensored-ai-chat",
-        "uncensored-ai-image-video-generator",
-        "unrestricted-ai",
-        "unrestricted-ai-image-generator",
-        "unrestricted-ai-video-generator",
-        "wan-nsfw"
-      ],
-      "created_at": "2026-12-26T18:25:56Z",
-      "updated_at": "2026-12-29T01:34:22Z",
-      "license": null,
-      "readme_snippet": "-NSFW-AI-Image-Video-Generator\n 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/"
     },
     {
       "id": 1508117110,
@@ -151,9 +118,9 @@
       "html_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "language": "JavaScript",
-      "stargazers_count": 2506,
-      "forks_count": 274,
-      "open_issues_count": 11,
+      "stargazers_count": 3094,
+      "forks_count": 307,
+      "open_issues_count": 8,
       "topics": [
         "anthropic",
         "anthropic-claude",
@@ -165,72 +132,12 @@
         "reverse-enginnering"
       ],
       "created_at": "2026-12-23T04:35:10Z",
-      "updated_at": "2026-12-29T01:34:17Z",
+      "updated_at": "2026-12-29T23:06:44Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
       },
       "readme_snippet": "LiteLoaderCC\n  \n简体中文 · English\n  \n给 Claude Desktop 装上插件，Fuck Claude！\n> [!IMPORTANT]\n> WJZ_P：感谢大家的传播与支持！(・ω・)ノ\n>\n> | 时间（UTC+8） | 发生了什么 |\n> | --- | --- |\n> | 12 月 27 日 约 02:00 | 我在 Linux Do 发帖公开 umber-finch 的完整拆解 |\n> | 12 月 27 日 中午 | V2EX、B站 相继发布，大家开始扩散 |\n> | 12 月 28 日 11:03 | 官方上传新版 20.3155.2，umber-f"
-    },
-    {
-      "id": 1509944576,
-      "full_name": "canaone-ca/canada-one",
-      "name": "canada-one",
-      "owner": {
-        "login": "canaone-ca",
-        "avatar_url": "https://avatars.githubusercontent.com/u/373104254?v=4"
-      },
-      "html_url": "https://github.com/canaone-ca/canada-one",
-      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-      "language": "JavaScript",
-      "stargazers_count": 1960,
-      "forks_count": 4,
-      "open_issues_count": 0,
-      "topics": [
-        "accessibility",
-        "canada",
-        "city-guide",
-        "classifieds",
-        "english-language",
-        "local-news",
-        "newcomers",
-        "offline-first",
-        "progressive-web-app",
-        "public-transit",
-        "russian-language",
-        "toronto",
-        "weather"
-      ],
-      "created_at": "2026-12-24T10:10:00Z",
-      "updated_at": "2026-12-28T19:40:49Z",
-      "license": {
-        "spdx_id": "CC-BY-4.0",
-        "key": "cc-by-4.0"
-      },
-      "readme_snippet": "!Canada One\nCanada One · Guides and mini apps\nPlan your first weeks in Canada with a checklist for your province, then explore housing, jobs and local services in English or Russian.\nTry the nine mini apps · Читать по-русски · Visit Canada One\n  \n!Canada One mini apps in the browser\nWhat’s new in 1."
-    },
-    {
-      "id": 1511554330,
-      "full_name": "rysana-os/ftlc",
-      "name": "ftlc",
-      "owner": {
-        "login": "rysana-os",
-        "avatar_url": "https://avatars.githubusercontent.com/u/342216017?v=4"
-      },
-      "html_url": "https://github.com/rysana-os/ftlc",
-      "description": "FTLC is a C and C++ compiler",
-      "language": "C++",
-      "stargazers_count": 1925,
-      "forks_count": 121,
-      "open_issues_count": 674,
-      "topics": [],
-      "created_at": "2026-12-25T16:00:50Z",
-      "updated_at": "2026-12-29T01:33:31Z",
-      "license": {
-        "spdx_id": "NOASSERTION",
-        "key": "other"
-      },
-      "readme_snippet": "FTLC\nFTLC is a fast C23 and C++23 compiler with its own runtime and library.\n- Tested against GCC and Clang on tens of millions of programs and real-world projects.\n- Zero dependencies; static executables for x86-64 Linux (best support), arm64 Linux, macOS,\n  Windows and WebAssembly (WASI).\n- Optimi"
     },
     {
       "id": 1511970976,
@@ -243,9 +150,9 @@
       "html_url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
-      "stargazers_count": 1747,
-      "forks_count": 123,
-      "open_issues_count": 141,
+      "stargazers_count": 2369,
+      "forks_count": 154,
+      "open_issues_count": 227,
       "topics": [
         "android",
         "arm64",
@@ -262,12 +169,108 @@
         "x86"
       ],
       "created_at": "2026-12-26T01:02:34Z",
-      "updated_at": "2026-12-29T01:32:06Z",
+      "updated_at": "2026-12-29T23:06:51Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
       },
       "readme_snippet": "PocketNT\nRun Windows programs on Android: ARM64 natively, x64 and 32-bit x86 with Windows' own translator.\nPocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs\ninto ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answe"
+    },
+    {
+      "id": 1514605974,
+      "full_name": "zhinea/tinydroid",
+      "name": "tinydroid",
+      "owner": {
+        "login": "zhinea",
+        "avatar_url": "https://avatars.githubusercontent.com/u/79736504?v=4"
+      },
+      "html_url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "language": "C",
+      "stargazers_count": 2193,
+      "forks_count": 272,
+      "open_issues_count": 56,
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
+      ],
+      "created_at": "2026-12-28T04:20:34Z",
+      "updated_at": "2026-12-29T23:12:21Z",
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "key": "other"
+      },
+      "readme_snippet": "> [!WARNING]\n> Tinydroid is not affiliated with any token, coin or crypto community. If anyone uses the name Tinydroid for one, it is not us. That includes the token on Solana.\nThe same app on the same Android™ 11: 2,962 MB of RAM in Android Studio's emulator, 6 MB in Tinydroid.\nTinydroid runs Andro"
+    },
+    {
+      "id": 1516403733,
+      "full_name": "andrew-babo/gflow4ai",
+      "name": "gflow4ai",
+      "owner": {
+        "login": "andrew-babo",
+        "avatar_url": "https://avatars.githubusercontent.com/u/204065716?v=4"
+      },
+      "html_url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stargazers_count": 2062,
+      "forks_count": 40,
+      "open_issues_count": 0,
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron",
+        "google-flow",
+        "image-generation",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "rest-api",
+        "veo",
+        "video-generation",
+        "windows"
+      ],
+      "created_at": "2026-12-29T09:47:29Z",
+      "updated_at": "2026-12-29T22:14:01Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "GFlow4AI\nGFlow for AI Agents.\nGFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it.\nWebsite ·\nFeatures"
+    },
+    {
+      "id": 1511554330,
+      "full_name": "rysana-os/ftlc",
+      "name": "ftlc",
+      "owner": {
+        "login": "rysana-os",
+        "avatar_url": "https://avatars.githubusercontent.com/u/342216017?v=4"
+      },
+      "html_url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "stargazers_count": 2052,
+      "forks_count": 131,
+      "open_issues_count": 700,
+      "topics": [],
+      "created_at": "2026-12-25T16:00:50Z",
+      "updated_at": "2026-12-29T23:10:38Z",
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "key": "other"
+      },
+      "readme_snippet": "FTLC\nFTLC is a fast C23 and C++23 compiler with its own runtime and library.\n- Tested against GCC and Clang on tens of millions of programs and real-world projects.\n- Zero dependencies; static executables for x86-64 Linux (best support), arm64 Linux, macOS,\n  Windows and WebAssembly (WASI).\n- Optimi"
     }
   ]
 }
