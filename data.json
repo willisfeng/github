@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T23:14:19.879Z",
-  "query_date_range": "2026-12-22 ~ 2026-12-29",
-  "total_found": 2385662,
+  "updated_at": "2026-12-30T23:23:38.515Z",
+  "query_date_range": "2026-12-23 ~ 2026-12-30",
+  "total_found": 2383826,
   "count": 9,
   "repos": [
     {
@@ -15,12 +15,12 @@
       "html_url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stargazers_count": 11992,
-      "forks_count": 1323,
-      "open_issues_count": 523,
+      "stargazers_count": 13164,
+      "forks_count": 1435,
+      "open_issues_count": 818,
       "topics": [],
       "created_at": "2026-12-24T22:29:12Z",
-      "updated_at": "2026-12-29T23:11:56Z",
+      "updated_at": "2026-12-30T23:22:14Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
@@ -38,12 +38,12 @@
       "html_url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stargazers_count": 8029,
-      "forks_count": 1265,
-      "open_issues_count": 1079,
+      "stargazers_count": 8263,
+      "forks_count": 1319,
+      "open_issues_count": 1249,
       "topics": [],
       "created_at": "2026-12-24T12:09:19Z",
-      "updated_at": "2026-12-29T22:50:50Z",
+      "updated_at": "2026-12-30T23:15:54Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -61,12 +61,12 @@
       "html_url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stargazers_count": 6826,
-      "forks_count": 381,
-      "open_issues_count": 92,
+      "stargazers_count": 7698,
+      "forks_count": 464,
+      "open_issues_count": 96,
       "topics": [],
       "created_at": "2026-12-25T22:13:37Z",
-      "updated_at": "2026-12-29T23:12:31Z",
+      "updated_at": "2026-12-30T23:21:35Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -84,9 +84,9 @@
       "html_url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stargazers_count": 4931,
-      "forks_count": 367,
-      "open_issues_count": 465,
+      "stargazers_count": 5507,
+      "forks_count": 432,
+      "open_issues_count": 436,
       "topics": [
         "automation",
         "blood",
@@ -100,7 +100,7 @@
         "web-scraping"
       ],
       "created_at": "2026-12-25T22:36:33Z",
-      "updated_at": "2026-12-29T23:13:55Z",
+      "updated_at": "2026-12-30T23:13:36Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -108,36 +108,38 @@
       "readme_snippet": "A whole browser in one 26 MB file.\n  Built for scraping and automation. Written from scratch in Blood. No Chromium inside.\n  \n  \n  \n  \n  \n  \n  Quickstart ·\n  What it's for ·\n  Benchmarks ·\n  Commands ·\n  Playwright &amp; friends ·\n  Docs\nQuickstart\nWith Node, there's nothing to install at all:\nWindo"
     },
     {
-      "id": 1508117110,
-      "full_name": "LiteLoaderCC/LiteloaderCC",
-      "name": "LiteloaderCC",
+      "id": 1514605974,
+      "full_name": "zhinea/tinydroid",
+      "name": "tinydroid",
       "owner": {
-        "login": "LiteLoaderCC",
-        "avatar_url": "https://avatars.githubusercontent.com/u/373443172?v=4"
+        "login": "zhinea",
+        "avatar_url": "https://avatars.githubusercontent.com/u/79736504?v=4"
       },
-      "html_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "language": "JavaScript",
-      "stargazers_count": 3094,
-      "forks_count": 307,
-      "open_issues_count": 8,
+      "html_url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "language": "Rust",
+      "stargazers_count": 3614,
+      "forks_count": 402,
+      "open_issues_count": 69,
       "topics": [
-        "anthropic",
-        "anthropic-claude",
-        "claude",
-        "claude-code",
-        "network",
-        "network-analysis",
-        "network-security",
-        "reverse-enginnering"
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
       ],
-      "created_at": "2026-12-23T04:35:10Z",
-      "updated_at": "2026-12-29T23:06:44Z",
+      "created_at": "2026-12-28T04:20:34Z",
+      "updated_at": "2026-12-30T23:19:27Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
       },
-      "readme_snippet": "LiteLoaderCC\n  \n简体中文 · English\n  \n给 Claude Desktop 装上插件，Fuck Claude！\n> [!IMPORTANT]\n> WJZ_P：感谢大家的传播与支持！(・ω・)ノ\n>\n> | 时间（UTC+8） | 发生了什么 |\n> | --- | --- |\n> | 12 月 27 日 约 02:00 | 我在 Linux Do 发帖公开 umber-finch 的完整拆解 |\n> | 12 月 27 日 中午 | V2EX、B站 相继发布，大家开始扩散 |\n> | 12 月 28 日 11:03 | 官方上传新版 20.3155.2，umber-f"
+      "readme_snippet": "> [!WARNING]\n> Tinydroid is not affiliated with any token, coin or crypto community. If anyone uses the name Tinydroid for one, it is not us. That includes the token on Solana.\nThe same app on the same Android™ 11: 2,962 MB of RAM in Android Studio's emulator, 6 MB in Tinydroid.\nTinydroid runs Andro"
     },
     {
       "id": 1511970976,
@@ -150,9 +152,9 @@
       "html_url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
-      "stargazers_count": 2369,
-      "forks_count": 154,
-      "open_issues_count": 227,
+      "stargazers_count": 3318,
+      "forks_count": 208,
+      "open_issues_count": 295,
       "topics": [
         "android",
         "arm64",
@@ -169,85 +171,58 @@
         "x86"
       ],
       "created_at": "2026-12-26T01:02:34Z",
-      "updated_at": "2026-12-29T23:06:51Z",
+      "updated_at": "2026-12-30T23:20:16Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
       },
-      "readme_snippet": "PocketNT\nRun Windows programs on Android: ARM64 natively, x64 and 32-bit x86 with Windows' own translator.\nPocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs\ninto ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answe"
+      "readme_snippet": "PocketNT\nRun Windows programs on Android, and in beta on Linux and macOS: ARM64 natively, x64 and 32-bit x86 too.\nPocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs\ninto ordinary processes, where ARM64 code runs directly on the phone's CPU, and it answer"
     },
     {
-      "id": 1514605974,
-      "full_name": "zhinea/tinydroid",
-      "name": "tinydroid",
+      "id": 1514814516,
+      "full_name": "NarYuki/Droidmony",
+      "name": "Droidmony",
       "owner": {
-        "login": "zhinea",
-        "avatar_url": "https://avatars.githubusercontent.com/u/79736504?v=4"
+        "login": "NarYuki",
+        "avatar_url": "https://avatars.githubusercontent.com/u/119187792?v=4"
       },
-      "html_url": "https://github.com/zhinea/tinydroid",
-      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "language": "C",
-      "stargazers_count": 2193,
-      "forks_count": 272,
-      "open_issues_count": 56,
-      "topics": [
-        "adb",
-        "android",
-        "android-emulator",
-        "arm64",
-        "emulator",
-        "jit",
-        "lightweight",
-        "low-memory",
-        "rust",
-        "webassembly"
-      ],
-      "created_at": "2026-12-28T04:20:34Z",
-      "updated_at": "2026-12-29T23:12:21Z",
+      "html_url": "https://github.com/NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "language": "Kotlin",
+      "stargazers_count": 2658,
+      "forks_count": 246,
+      "open_issues_count": 131,
+      "topics": [],
+      "created_at": "2026-12-28T08:05:24Z",
+      "updated_at": "2026-12-30T23:21:27Z",
       "license": {
-        "spdx_id": "NOASSERTION",
-        "key": "other"
+        "spdx_id": "AGPL-3.0",
+        "key": "agpl-3.0"
       },
-      "readme_snippet": "> [!WARNING]\n> Tinydroid is not affiliated with any token, coin or crypto community. If anyone uses the name Tinydroid for one, it is not us. That includes the token on Solana.\nThe same app on the same Android™ 11: 2,962 MB of RAM in Android Studio's emulator, 6 MB in Tinydroid.\nTinydroid runs Andro"
+      "readme_snippet": "An app that runs HarmonyOS on Android phones, without root or a virtual machine.\n  Getting started ·\n  How it works ·\n  Build ·\n  日本語 ·\n  简体中文\n---\nDroidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's"
     },
     {
-      "id": 1516403733,
-      "full_name": "andrew-babo/gflow4ai",
-      "name": "gflow4ai",
+      "id": 1516168762,
+      "full_name": "constantterm/gln",
+      "name": "gln",
       "owner": {
-        "login": "andrew-babo",
-        "avatar_url": "https://avatars.githubusercontent.com/u/204065716?v=4"
+        "login": "constantterm",
+        "avatar_url": "https://avatars.githubusercontent.com/u/375011991?v=4"
       },
-      "html_url": "https://github.com/andrew-babo/gflow4ai",
-      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "language": "TypeScript",
-      "stargazers_count": 2062,
-      "forks_count": 40,
-      "open_issues_count": 0,
-      "topics": [
-        "ai-agents",
-        "chatgpt",
-        "claude",
-        "cursor",
-        "desktop-app",
-        "electron",
-        "google-flow",
-        "image-generation",
-        "mcp",
-        "mcp-server",
-        "open-source",
-        "rest-api",
-        "veo",
-        "video-generation",
-        "windows"
-      ],
-      "created_at": "2026-12-29T09:47:29Z",
-      "updated_at": "2026-12-29T22:14:01Z",
+      "html_url": "https://github.com/constantterm/gln",
+      "description": null,
+      "language": "Lean",
+      "stargazers_count": 2454,
+      "forks_count": 502,
+      "open_issues_count": 231,
+      "topics": [],
+      "created_at": "2026-12-29T06:10:22Z",
+      "updated_at": "2026-12-30T23:16:09Z",
       "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
+        "spdx_id": "Apache-2.0",
+        "key": "apache-2.0"
       },
-      "readme_snippet": "GFlow4AI\nGFlow for AI Agents.\nGFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it.\nWebsite ·\nFeatures"
+      "readme_snippet": "12/25/66–12/25/26,\\\nanonymous,\\\nLanglands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in Challenge.lean. Eclectic "
     },
     {
       "id": 1511554330,
@@ -260,12 +235,12 @@
       "html_url": "https://github.com/rysana-os/ftlc",
       "description": "FTLC is a C and C++ compiler",
       "language": "C++",
-      "stargazers_count": 2052,
-      "forks_count": 131,
-      "open_issues_count": 700,
+      "stargazers_count": 2138,
+      "forks_count": 139,
+      "open_issues_count": 1047,
       "topics": [],
       "created_at": "2026-12-25T16:00:50Z",
-      "updated_at": "2026-12-29T23:10:38Z",
+      "updated_at": "2026-12-30T23:01:09Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
