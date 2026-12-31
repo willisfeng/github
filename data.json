@@ -1,55 +1,9 @@
 {
-  "updated_at": "2026-12-30T23:23:38.515Z",
-  "query_date_range": "2026-12-23 ~ 2026-12-30",
-  "total_found": 2383826,
+  "updated_at": "2026-12-31T23:15:51.290Z",
+  "query_date_range": "2026-12-24 ~ 2026-12-31",
+  "total_found": 2359168,
   "count": 9,
   "repos": [
-    {
-      "id": 1510691550,
-      "full_name": "fursonek/smooth",
-      "name": "smooth",
-      "owner": {
-        "login": "fursonek",
-        "avatar_url": "https://avatars.githubusercontent.com/u/47711797?v=4"
-      },
-      "html_url": "https://github.com/fursonek/smooth",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "language": "Rust",
-      "stargazers_count": 13164,
-      "forks_count": 1435,
-      "open_issues_count": 818,
-      "topics": [],
-      "created_at": "2026-12-24T22:29:12Z",
-      "updated_at": "2026-12-30T23:22:14Z",
-      "license": {
-        "spdx_id": "GPL-3.0",
-        "key": "gpl-3.0"
-      },
-      "readme_snippet": "Smooth\nA shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.\nDownload · Discord · What is new\n!Dark theme: quick settings, home panel and Start above the bar\nSmooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It i"
-    },
-    {
-      "id": 1510069953,
-      "full_name": "yetone/alma",
-      "name": "alma",
-      "owner": {
-        "login": "yetone",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1206493?v=4"
-      },
-      "html_url": "https://github.com/yetone/alma",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "language": "Go",
-      "stargazers_count": 8263,
-      "forks_count": 1319,
-      "open_issues_count": 1249,
-      "topics": [],
-      "created_at": "2026-12-24T12:09:19Z",
-      "updated_at": "2026-12-30T23:15:54Z",
-      "license": {
-        "spdx_id": "MIT",
-        "key": "mit"
-      },
-      "readme_snippet": "Alma\nAlma is an AI agent harness and the GUI client for herdr\non macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex\nand pi agent as a chat, tells you which one needs you, and lets you answer from\nyour desk or your phone. It also has its own agent with every major model\nprov"
-    },
     {
       "id": 1511861985,
       "full_name": "anomalyco/bloodshot",
@@ -61,17 +15,17 @@
       "html_url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stargazers_count": 7698,
-      "forks_count": 464,
-      "open_issues_count": 96,
+      "stargazers_count": 8470,
+      "forks_count": 523,
+      "open_issues_count": 131,
       "topics": [],
       "created_at": "2026-12-25T22:13:37Z",
-      "updated_at": "2026-12-30T23:21:35Z",
+      "updated_at": "2026-12-31T23:14:36Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
       },
-      "readme_snippet": "A code-first film studio written in Blood.\nInstall · Example films · Make a film · Docs\n> [!WARNING]\n> Bloodshot is early (0.1.0) and will change a lot, with no backward compatibility before 1.0.\n> It targets Blood 0.0.23.\nWrite a film in code instead of clicking through five different apps. Bloodsh"
+      "readme_snippet": "A code-first film studio written in Blood.\nInstall · Example films · Make a film · Docs\n> [!WARNING]\n> Bloodshot is early (0.1.0) and will change a lot, with no backward compatibility before 1.0.\n> It targets Blood 0.0.29.\nWrite a film in code instead of clicking through five different apps. Bloodsh"
     },
     {
       "id": 1511877451,
@@ -84,9 +38,9 @@
       "html_url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stargazers_count": 5507,
-      "forks_count": 432,
-      "open_issues_count": 436,
+      "stargazers_count": 5900,
+      "forks_count": 475,
+      "open_issues_count": 268,
       "topics": [
         "automation",
         "blood",
@@ -100,7 +54,7 @@
         "web-scraping"
       ],
       "created_at": "2026-12-25T22:36:33Z",
-      "updated_at": "2026-12-30T23:13:36Z",
+      "updated_at": "2026-12-31T23:04:08Z",
       "license": {
         "spdx_id": "MIT",
         "key": "mit"
@@ -118,9 +72,9 @@
       "html_url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "language": "Rust",
-      "stargazers_count": 3614,
-      "forks_count": 402,
-      "open_issues_count": 69,
+      "stargazers_count": 4352,
+      "forks_count": 476,
+      "open_issues_count": 100,
       "topics": [
         "adb",
         "android",
@@ -134,7 +88,7 @@
         "webassembly"
       ],
       "created_at": "2026-12-28T04:20:34Z",
-      "updated_at": "2026-12-30T23:19:27Z",
+      "updated_at": "2026-12-31T23:15:09Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
@@ -152,9 +106,9 @@
       "html_url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
-      "stargazers_count": 3318,
-      "forks_count": 208,
-      "open_issues_count": 295,
+      "stargazers_count": 4280,
+      "forks_count": 305,
+      "open_issues_count": 180,
       "topics": [
         "android",
         "arm64",
@@ -171,12 +125,56 @@
         "x86"
       ],
       "created_at": "2026-12-26T01:02:34Z",
-      "updated_at": "2026-12-30T23:20:16Z",
+      "updated_at": "2026-12-31T23:09:31Z",
       "license": {
         "spdx_id": "GPL-3.0",
         "key": "gpl-3.0"
       },
       "readme_snippet": "PocketNT\nRun Windows programs on Android, and in beta on Linux and macOS: ARM64 natively, x64 and 32-bit x86 too.\nPocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs\ninto ordinary processes, where ARM64 code runs directly on the phone's CPU, and it answer"
+    },
+    {
+      "id": 1518415022,
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "name": "wet-pixels",
+      "owner": {
+        "login": "DeadInternetStudios",
+        "avatar_url": "https://avatars.githubusercontent.com/u/132347856?v=4"
+      },
+      "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "language": "Python",
+      "stargazers_count": 3799,
+      "forks_count": 225,
+      "open_issues_count": 3,
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art",
+        "game-development",
+        "gamedev",
+        "godot",
+        "godot4",
+        "normal-mapping",
+        "pillow",
+        "pixel-art",
+        "python",
+        "sprite-animation",
+        "sprite-sheet",
+        "sprites",
+        "weather-effects"
+      ],
+      "created_at": "2026-12-30T17:21:59Z",
+      "updated_at": "2026-12-31T23:13:14Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "“Pixel artists, I'm sorry.”\n    — numbers\n  \n  Install · 0.2.0&nbsp;alpha.1 · Light · Docs · MIT\n  Real 2D pixel art on your canvas. The same pixels act as smart objects in your game engine.\n  Make any kind of pixel art game in Godot or any other engine with the Wet Pixels AI skill.\n  In Godot, cont"
     },
     {
       "id": 1514814516,
@@ -189,12 +187,12 @@
       "html_url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin",
-      "stargazers_count": 2658,
-      "forks_count": 246,
-      "open_issues_count": 131,
+      "stargazers_count": 3246,
+      "forks_count": 303,
+      "open_issues_count": 111,
       "topics": [],
       "created_at": "2026-12-28T08:05:24Z",
-      "updated_at": "2026-12-30T23:21:27Z",
+      "updated_at": "2026-12-31T23:13:59Z",
       "license": {
         "spdx_id": "AGPL-3.0",
         "key": "agpl-3.0"
@@ -212,12 +210,12 @@
       "html_url": "https://github.com/constantterm/gln",
       "description": null,
       "language": "Lean",
-      "stargazers_count": 2454,
-      "forks_count": 502,
-      "open_issues_count": 231,
+      "stargazers_count": 2955,
+      "forks_count": 614,
+      "open_issues_count": 265,
       "topics": [],
       "created_at": "2026-12-29T06:10:22Z",
-      "updated_at": "2026-12-30T23:16:09Z",
+      "updated_at": "2026-12-31T23:09:55Z",
       "license": {
         "spdx_id": "Apache-2.0",
         "key": "apache-2.0"
@@ -235,17 +233,56 @@
       "html_url": "https://github.com/rysana-os/ftlc",
       "description": "FTLC is a C and C++ compiler",
       "language": "C++",
-      "stargazers_count": 2138,
-      "forks_count": 139,
-      "open_issues_count": 1047,
+      "stargazers_count": 2260,
+      "forks_count": 155,
+      "open_issues_count": 1461,
       "topics": [],
       "created_at": "2026-12-25T16:00:50Z",
-      "updated_at": "2026-12-30T23:01:09Z",
+      "updated_at": "2026-12-31T23:07:03Z",
       "license": {
         "spdx_id": "NOASSERTION",
         "key": "other"
       },
       "readme_snippet": "FTLC\nFTLC is a fast C23 and C++23 compiler with its own runtime and library.\n- Tested against GCC and Clang on tens of millions of programs and real-world projects.\n- Zero dependencies; static executables for x86-64 Linux (best support), arm64 Linux, macOS,\n  Windows and WebAssembly (WASI).\n- Optimi"
+    },
+    {
+      "id": 1516403733,
+      "full_name": "andrew-babo/gflow4ai",
+      "name": "gflow4ai",
+      "owner": {
+        "login": "andrew-babo",
+        "avatar_url": "https://avatars.githubusercontent.com/u/204065716?v=4"
+      },
+      "html_url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stargazers_count": 2157,
+      "forks_count": 65,
+      "open_issues_count": 2,
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron",
+        "google-flow",
+        "image-generation",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "rest-api",
+        "veo",
+        "video-generation",
+        "windows"
+      ],
+      "created_at": "2026-12-29T09:47:29Z",
+      "updated_at": "2026-12-31T20:32:16Z",
+      "license": {
+        "spdx_id": "MIT",
+        "key": "mit"
+      },
+      "readme_snippet": "GFlow4AI\nGFlow for AI Agents.\nGFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it.\nWebsite ·\nFeatures"
     }
   ]
 }
